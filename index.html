@@ -1,998 +1,435 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Kunthive Work: everything we have built</title>
-<meta name="description" content="A build report from a small studio in Bengaluru. Websites for businesses, the software that runs them, and open-source experiments from the lab. The honest list of everything we have built." />
-<meta name="robots" content="index, follow, max-image-preview:large" />
-<link rel="canonical" href="https://work.kuntaio.in/" />
-<meta name="author" content="Kunthive" />
-<meta name="theme-color" content="#000000" />
-<meta name="color-scheme" content="dark" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Kunthive Work" />
-<meta property="og:title" content="Kunthive Work: everything we have built" />
-<meta property="og:description" content="A build report from a small studio in Bengaluru. Websites, internal software, and open-source experiments." />
-<meta property="og:url" content="https://work.kuntaio.in/" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kunthive Work: everything we have built" />
-<meta name="twitter:description" content="A build report from a small studio in Bengaluru. Websites, internal software, and open-source experiments." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 400 400&#39;%3E%3Crect width=&#39;400&#39; height=&#39;400&#39; fill=&#39;%23000000&#39;/%3E%3Cpath d=&#39;M145 95 L185 95 L185 185 L250 120 L285 140 L220 200 L275 255 L245 280 L185 220 L185 305 L145 305 Z&#39; fill=&#39;%23FFFFFF&#39;/%3E%3C/svg%3E" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work by Kunthive — Project Index</title>
+<meta name="description" content="Explore client websites, business software and open-source projects from Kunthive, an independent studio in Bengaluru.">
+<link rel="canonical" href="https://work.kunthive.in/">
+<meta property="og:url" content="https://work.kunthive.in/">
+<meta property="og:title" content="Work by Kunthive — Project Index">
+<meta property="og:description" content="Websites, business software and experiments from Kunthive, Bengaluru.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='white'/%3E%3Cpath d='M145 95 L185 95 L185 185 L250 120 L285 140 L220 200 L275 255 L245 280 L185 220 L185 305 L145 305 Z' fill='black'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-/* =========================================================================
-   Kunthive Work — Build Report
-
-   FORMAT: this page is a report, not a portfolio. It reads top to bottom,
-   in acts, and nothing is hidden behind a click. An annual report does not
-   have filter chips or accordions, so neither does this.
-
-   ORDER: the acts are sequenced by distance from a paying client.
-   Act 01 is work someone paid for. Act 05 is work nobody asked for yet.
-   The numbering carries that axis; it is not decoration.
-
-   SIGNATURE: each act opens with its numeral set in Instrument Serif at
-   display scale, bleeding off the right edge, filled with an amber-to-
-   bronze gradient that fades to nothing before it reaches the baseline.
-   It is the only place colour appears at size. Everything else is black,
-   white, and hairlines.
-
-   Type   : Instrument Serif (display) / Plus Jakarta Sans (body) /
-            JetBrains Mono (labels, data, stack) / Dancing Script (sign-off)
-   Colour : #000 ground, #fff ink, one amber (#dd8a3a) spent four times.
-   Radius : cards 16px, controls full pill, structural rules 0.
-   Z-index: 1 act numeral, 30 act rail, 40 top bar, 60 skip link.
-   ========================================================================= */
-:root{
-  --ink:#000;
-  --paper:#fff;
-  --s1:#0b0b0b;
-  --s2:#131313;
-  --line:rgba(255,255,255,.09);
-  --line-2:rgba(255,255,255,.20);
-  --dim:rgba(255,255,255,.68);    /*  8.7:1 on black — body copy   */
-  --dim-2:rgba(255,255,255,.56);  /*  6.0:1 — labels, meta         */
-  --dim-3:rgba(255,255,255,.46);  /*  4.6:1 — ambient, still AA    */
-  --amber:#dd8a3a;
-  --bronze:#966230;
-  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
-  --sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  --script:"Dancing Script",cursive;
-  --bar:56px;
-  --rail:46px;
-  --max:1180px;
-  --pad:clamp(20px,5vw,64px);
-  --ease:cubic-bezier(.22,1,.36,1);
+:root {
+  color-scheme:light;
+  --bg:#fff; --panel:#f7f7f7; --ink:#1a1a1a; --muted:#565656;
+  --line:#dedede; --control:#979797; --subtle:#ededed; --inverse:#fff;
+  --display:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --body:Inter,-apple-system,"Segoe UI",Arial,sans-serif;
 }
-*{box-sizing:border-box}
-html{background:var(--ink);color-scheme:dark;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-[id]{scroll-margin-top:calc(var(--bar) + var(--rail) + 26px)}
-body{
-  margin:0;padding-top:var(--bar);
-  background:var(--ink);color:var(--paper);
-  font-family:var(--sans);font-size:16.5px;line-height:1.7;font-weight:400;
-  overflow-x:clip;-webkit-font-smoothing:antialiased;
-  -webkit-tap-highlight-color:transparent;
+*,*::before,*::after {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:92px}
+body {margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--body)}
+a {color:inherit;text-decoration:none}
+button,input {font:inherit}
+button {cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid var(--ink);outline-offset:4px}
+[hidden] {display:none!important}
+.wrap {width:min(1120px,calc(100% - 96px));margin-inline:auto}
+.skip {position:fixed;z-index:20;left:16px;top:12px;transform:translateY(-150%);background:var(--ink);color:var(--bg);padding:8px 12px}
+.skip:focus {transform:none}
+.mast {border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}
+.mast-inner {width:min(1200px,calc(100% - 80px));min-height:55px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand {display:inline-flex;align-items:center;gap:10px;white-space:nowrap;font:600 .875rem/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
+.mark {display:grid;place-items:center;width:24px;height:24px;border:1px solid currentColor}
+.mark svg {width:100%;height:100%;fill:currentColor}
+.nav {display:flex;align-items:stretch;font:500 .8125rem/1.3 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nav a {display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:0 clamp(12px,3vw,36px);border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible {background:var(--subtle);border-bottom-color:var(--ink);color:var(--ink)}
+.action:hover,.text-link:hover {text-decoration-thickness:2px}
+.control {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 17px;border:1px solid var(--line);font:500 .875rem/1.3 var(--display);letter-spacing:.04em;white-space:nowrap}
+.control:hover {border-color:var(--ink);background:var(--subtle)}
+.kicker {margin:0;color:var(--muted);text-transform:uppercase;font:600 .8125rem/1.4 var(--display);letter-spacing:.1em}
+.hero {padding:66px 0 48px;border-bottom:1px solid var(--line)}
+.hero .kicker {display:inline-block;padding:7px 10px;border:1px solid var(--line)}
+h1,h2,h3,p {margin-top:0}
+h1,h2,h3 {font-weight:500}
+h1 {font:600 clamp(2.85rem,6.3vw,4.75rem)/1.05 var(--display);letter-spacing:-.02em;margin:20px 0 19px;text-wrap:balance}
+.hero-copy p {color:var(--muted);margin-bottom:24px;max-width:61ch;text-wrap:pretty}
+.primary {background:var(--ink);color:var(--inverse);border-color:var(--ink)}
+.primary:hover {background:#333;color:var(--inverse)}
+.section {padding:38px 0 0}
+.section-head {display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 21px}
+h2 {font:500 clamp(2rem,4.15vw,2.75rem)/1.1 var(--display);letter-spacing:-.01em;margin:0}
+.section-head > p {color:var(--muted);max-width:41ch;margin:0}
+.featured {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.feature {min-width:0;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.art {aspect-ratio:2.15;overflow:hidden;display:grid;place-items:center;padding:6.5% 9%;position:relative}
+.art.ravi {background:#d1d1d1}
+.art.tilak {background:#ededed}
+.art.artha {background:#bdbdbd}
+.mini {width:100%;height:100%;position:relative;z-index:1;overflow:hidden;box-shadow:0 8px 19px #0002;background:#181818}
+.mini-top {display:flex;justify-content:space-between;align-items:center;padding:5px 8px;font-size:clamp(.45rem,.62vw,.65rem);font-weight:800;letter-spacing:.06em;line-height:1.2;min-height:20px}
+.mini-title {font:500 clamp(1.1rem,2.3vw,2rem)/1 var(--display);padding:8% 8% 0;position:relative;z-index:1;margin:0}
+.mini-line {height:3px;width:21%;background:currentColor;margin:6% 8% 0;opacity:.45}
+.ravi .mini {background:#181818;color:#fff}
+.ravi .mini-top {border-bottom:1px solid #606060}
+.architecture {position:absolute;inset:30% -2% -30% 48%;transform:skewY(-20deg);background:repeating-linear-gradient(0deg,#8c8c8c 0 9px,#696969 9px 11px);box-shadow:-13px 11px 0 #484848}
+.architecture::before {content:"";position:absolute;inset:12% 0 0 18%;background:repeating-linear-gradient(90deg,#151515 0 12px,transparent 12px 24px);opacity:.88}
+.tilak .mini {background:#fff;color:#181818}
+.tilak .mini-top {border-bottom:1px solid #c8c8c8}
+.school-grid {position:absolute;right:5%;bottom:7%;width:37%;height:68%;border-radius:50% 50% 0 0;background:repeating-linear-gradient(90deg,#414141 0 9px,#9f9f9f 9px 15px);border:5px solid #d8d8d8}
+.artha .mini {color:#fff;background:#252525}
+.artha .mini-top {border-bottom:1px solid #646464}
+.bars {position:absolute;right:7%;bottom:12%;height:55%;width:33%;display:flex;align-items:end;gap:6%;border-bottom:1px solid #a0a0a0}
+.bars i {width:15%;height:var(--height);background:#d9d9d9}
+.feature-body {padding:16px 18px 13px;display:flex;flex:1;flex-direction:column}
+.feature h3 {font:600 clamp(1.3rem,2.6vw,1.68rem)/1.13 var(--display);margin:5px 0 9px}
+.feature-body > p:not(.kicker) {color:var(--muted);margin:0 0 12px;text-wrap:pretty}
+.actions {display:flex;align-items:center;flex-wrap:wrap;gap:1px 15px}
+.feature .actions {margin-top:auto;border-top:1px solid var(--line);padding-top:3px}
+.action {display:inline-flex;align-items:center;min-height:44px;color:var(--muted);background:none;border:0;padding:0;font:500 .875rem/1.3 var(--display);text-decoration:underline;text-underline-offset:4px;text-align:left}
+.visit {color:var(--ink);font-weight:700}
+.art-note {font-size:.84rem;color:var(--muted);margin:11px 0 0}
+.directory {padding:76px 0 0}
+.toolbar {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:13px;margin:20px 0 0;padding:12px;background:var(--panel);border:1px solid var(--line)}
+.filters {display:flex;flex-wrap:wrap;gap:7px}
+.filter {min-height:44px;color:var(--muted);background:var(--bg);border:1px solid var(--control);padding:7px 13px;font:500 .875rem/1.3 var(--display)}
+.filter:hover {border-color:var(--ink);color:var(--ink)}
+.filter[aria-pressed="true"] {border-color:var(--ink);background:var(--ink);color:var(--inverse)}
+.search {position:relative;display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--control);padding:0 12px;color:var(--muted);width:min(100%,285px)}
+.search-icon {display:block;flex:0 0 14px;width:14px;height:14px;border:2px solid currentColor;border-radius:50%;position:relative;margin-right:3px}
+.search-icon::after {content:"";width:6px;height:2px;background:currentColor;position:absolute;left:9px;top:10px;transform:rotate(45deg)}
+.search input {width:100%;min-width:0;min-height:44px;border:none;background:none;color:var(--ink);padding:8px 0;font-size:1rem}
+.search input::placeholder {color:var(--muted)}
+.search input:focus {outline:none}
+.search:focus-within {outline:2px solid var(--ink)}
+.result-options {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 16px;min-height:52px;padding:2px 0}
+.count {color:var(--muted);font-size:.875rem;margin:0}
+.availability {display:inline-flex;gap:8px;align-items:center;min-height:44px;color:var(--ink);font:500 .875rem/1.3 var(--display);cursor:pointer}
+.availability input {margin:0;width:17px;height:17px;accent-color:var(--ink)}
+.entry {display:grid;grid-template-columns:minmax(185px,1.08fr) minmax(190px,1.55fr) minmax(235px,.95fr);gap:23px;align-items:center;padding:15px 4px;border-top:1px solid var(--line)}
+.entry:hover,.entry:focus-within {background:var(--panel)}
+.entry h3 {font:600 1.24rem/1.18 var(--display);margin:0 0 8px}
+.entry p {margin:0;color:var(--muted)}
+.entry .actions {justify-content:flex-end}
+.entry .meta {display:flex;gap:7px 10px;align-items:center;flex-wrap:wrap;font-size:.84rem}
+.status {display:inline-flex;align-items:center;border:1px solid var(--line);padding:1px 7px;font:500 .8125rem/1.5 var(--display);color:var(--muted)}
+.status[data-kind="public"] {color:var(--ink);background:var(--subtle);border-color:var(--control)}
+.empty {border-top:1px solid var(--line);padding:20px 0;color:var(--muted)}
+.empty p {margin:0}
+.credits {margin-top:68px;padding:30px 0;border-block:1px solid var(--line);display:grid;gap:18px;grid-template-columns:1fr 2fr}
+.credits h2 {font-size:2rem}
+.credits p {color:var(--muted);margin:0}
+.text-link {text-decoration:underline;text-underline-offset:4px}
+.footer {display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0 38px;color:var(--muted)}
+.footer .brand {color:var(--ink)}
+dialog {background:var(--bg);color:var(--ink);border:1px solid var(--control);width:min(704px,calc(100% - 28px));max-height:calc(100% - 32px);padding:0 clamp(18px,5vw,38px) clamp(18px,5vw,38px);box-shadow:0 18px 65px #0004;overscroll-behavior:contain}
+dialog::backdrop {background:#0009}
+.dialog-top {display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:14px;padding:12px 0 9px;position:sticky;top:0;background:var(--bg);z-index:1;border-bottom:1px solid var(--line)}
+.close {color:var(--ink);background:var(--bg)}
+dialog h2 {overflow-wrap:anywhere;margin-bottom:16px}
+dialog p,dialog li {color:var(--muted)}
+dialog h3 {font:600 1.25rem/1.2 var(--display);margin:22px 0 8px}
+dialog ul {margin:0 0 16px;padding-left:21px}
+.workflow {display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.workflow li {min-height:36px;padding:6px 11px;border:1px solid var(--line);color:var(--ink);font-size:.875rem}
+.demo {padding:16px;border:1px solid var(--line);background:var(--panel);margin:16px 0 22px}
+.demo .kicker {margin-bottom:10px}
+.demo .filters {margin-bottom:13px}
+.demo .demo-title {color:var(--ink);margin:0 0 4px;font-weight:600}
+.demo .demo-value {margin:0}
+.dialog-links {gap:9px 12px;margin:0 0 20px}
+.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:950px) {
+  .wrap {width:calc(100% - 54px)}
+  .hero {padding-top:52px}
+  .entry {gap:13px;grid-template-columns:minmax(160px,.9fr) minmax(155px,1.1fr) minmax(125px,.65fr)}
 }
-a{color:inherit;text-decoration:none}
-p{margin:0}
-h1,h2,h3,h4{margin:0;font-weight:400;font-family:var(--serif)}
-img{max-width:100%;display:block}
-:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
-
-.wrap{width:100%;max-width:var(--max);margin:0 auto;
-  padding-left:max(var(--pad),env(safe-area-inset-left));
-  padding-right:max(var(--pad),env(safe-area-inset-right))}
-
-.skip{position:absolute;left:-9999px;z-index:60;padding:12px 20px;
-  background:var(--paper);color:var(--ink);font-family:var(--mono);font-size:12px}
-.skip:focus{left:14px;top:14px}
-
-/* ---------- shared type utilities ---------- */
-.mono{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;
-  text-transform:uppercase;font-weight:400;line-height:1.4}
-.prose{color:var(--dim);font-size:clamp(16px,1.2vw,17.5px);line-height:1.78}
-.prose p{max-width:70ch}
-.prose p + p{margin-top:22px}
-.prose strong{color:var(--paper);font-weight:600}
-.prose em{color:var(--paper);font-style:italic;font-family:var(--serif);font-size:1.1em}
-
-/* ---------- top bar ---------- */
-.bar{position:fixed;top:0;left:0;width:100%;height:var(--bar);z-index:40;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-  padding-left:max(var(--pad),env(safe-area-inset-left));
-  padding-right:max(var(--pad),env(safe-area-inset-right));
-  background:rgba(0,0,0,.84);border-bottom:1px solid var(--line);
-  backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%)}
-.brand{display:inline-flex;align-items:center;gap:11px;min-height:44px}
-.brand-mark{width:24px;height:24px;flex:none;display:grid;place-items:center;
-  background:var(--paper);border-radius:5px}
-.brand-mark svg{width:13px;height:13px;fill:var(--ink)}
-.brand-name{font-family:var(--serif);font-size:18px;letter-spacing:-.01em;white-space:nowrap}
-.brand-name i{font-style:normal;color:var(--dim-2)}
-.bar-right{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
-.bar-meta{color:var(--dim-3)}
-@media (max-width:720px){.bar-meta{display:none}}
-.bar-cta{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
-  border:1px solid var(--line-2);border-radius:999px;padding:9px 16px;
-  transition:background .25s,border-color .25s}
-.bar-cta:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-
-/* ---------- act rail ---------- */
-.rail{position:sticky;top:var(--bar);z-index:30;height:var(--rail);
-  background:rgba(0,0,0,.92);border-bottom:1px solid var(--line);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.rail-in{display:flex;align-items:stretch;height:100%;overflow-x:auto;
-  scrollbar-width:none;-ms-overflow-style:none;
-  padding-left:max(var(--pad),env(safe-area-inset-left));
-  padding-right:max(var(--pad),env(safe-area-inset-right));
-  max-width:var(--max);margin:0 auto}
-.rail-in::-webkit-scrollbar{display:none}
-.rail-in a{flex:none;display:inline-flex;align-items:center;gap:8px;
-  padding:0 clamp(12px,1.6vw,20px);white-space:nowrap;
-  font-family:var(--mono);font-size:10px;letter-spacing:.15em;text-transform:uppercase;
-  color:var(--dim-3);border-right:1px solid var(--line);
-  transition:color .3s var(--ease)}
-.rail-in a:first-child{padding-left:0}
-.rail-in a:last-child{border-right:0}
-.rail-in a:hover{color:var(--dim)}
-.rail-in a b{font-weight:500;color:var(--dim-3);transition:color .3s var(--ease)}
-.rail-in a.on{color:var(--paper)}
-.rail-in a.on b{color:var(--amber)}
-
-/* ---------- cover ---------- */
-.cover{padding:clamp(48px,9vw,110px) 0 clamp(52px,8vw,100px)}
-.cover-top{display:flex;justify-content:space-between;align-items:baseline;
-  gap:16px;flex-wrap:wrap;color:var(--dim-2);
-  padding-bottom:clamp(30px,5vw,54px);border-bottom:1px solid var(--line)}
-.cover-h{margin-top:clamp(32px,6vw,72px);
-  font-size:clamp(52px,12.2vw,168px);line-height:.85;letter-spacing:-.035em;
-  text-transform:uppercase}
-.cover-h em{display:block;font-style:italic;text-transform:none;
-  color:var(--dim-2);letter-spacing:-.02em;font-size:.44em;line-height:1.1;
-  margin-top:.16em}
-.cover-sub{margin-top:clamp(28px,4vw,44px);max-width:56ch;
-  color:var(--dim);font-size:clamp(16px,1.5vw,19px);line-height:1.7}
-.cover-sub b{color:var(--paper);font-weight:600}
-
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
-  margin-top:clamp(38px,6vw,72px);
-  background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.stat{background:var(--ink);padding:clamp(16px,2.4vw,28px)}
-.stat b{display:block;font-family:var(--serif);font-weight:400;
-  font-size:clamp(30px,4.6vw,58px);line-height:1;letter-spacing:-.025em}
-.stat span{display:block;margin-top:10px;font-family:var(--mono);font-size:9.5px;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--dim-2);line-height:1.5}
-@media (max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-/* ---------- two-column report block ---------- */
-.grid2{display:grid;grid-template-columns:minmax(0,172px) minmax(0,1fr);
-  gap:clamp(20px,4vw,64px)}
-.grid2-label{align-self:start;color:var(--dim-3)}
-@media (min-width:861px){.grid2-label{position:sticky;top:calc(var(--bar) + var(--rail) + 34px)}}
-@media (max-width:860px){.grid2{grid-template-columns:1fr;gap:16px}}
-
-.prologue{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
-
-/* ---------- act opener: the signature ---------- */
-.act{padding-top:clamp(64px,10vw,140px)}
-.act-head{position:relative;overflow:clip;
-  padding-bottom:clamp(28px,4.5vw,52px);border-bottom:1px solid var(--line)}
-.act .act-head{min-height:clamp(200px,23vw,310px)}
-@media (max-width:1000px){.act .act-head{padding-bottom:clamp(78px,14vw,130px)}}
-.act-num{position:absolute;z-index:0;right:0;bottom:-.16em;
-  font-family:var(--serif);font-weight:400;
-  font-size:clamp(118px,19vw,258px);line-height:.7;letter-spacing:-.05em;
-  background:linear-gradient(178deg,var(--amber) 0%,var(--bronze) 46%,rgba(150,98,48,0) 86%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  opacity:.30;pointer-events:none;user-select:none}
-.act-head > .act-label,
-.act-head > .act-h,
-.act-head > .act-p{position:relative;z-index:1}
-.act-label{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.act-label b{font-weight:500;color:var(--amber)}
-.act-label span{color:var(--dim-2)}
-.act-h{margin-top:clamp(18px,2.8vw,32px);
-  font-size:clamp(32px,5.6vw,74px);line-height:1;letter-spacing:-.028em;max-width:17ch}
-.act-p{margin-top:clamp(16px,2vw,24px);max-width:64ch;
-  color:var(--dim);font-size:clamp(15.5px,1.2vw,17px);line-height:1.72}
-
-/* ---------- dossiers ---------- */
-.docs{display:grid;gap:clamp(12px,1.5vw,18px);margin-top:clamp(26px,3.6vw,44px)}
-.doc{background:var(--s1);border:1px solid var(--line);border-radius:16px;
-  padding:clamp(20px,3vw,40px);
-  transition:border-color .35s var(--ease),background-color .35s var(--ease)}
-.doc:hover{border-color:var(--line-2);background:var(--s2)}
-.doc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.doc-n{color:var(--dim-2);padding-top:4px}
-.doc-pills{display:flex;gap:7px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;gap:7px;
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--dim-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;
-  white-space:nowrap}
-.pill::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--dim-3);flex:none}
-.pill.is-live{color:var(--paper)}
-.pill.is-live::before{background:var(--amber);box-shadow:0 0 0 3px rgba(221,138,58,.16)}
-.pill.is-oss::before{display:none}
-.pill.is-oss{padding-left:12px}
-
-.doc-h{margin-top:14px;font-size:clamp(26px,3.3vw,40px);line-height:1.04;letter-spacing:-.022em}
-.doc-tag{margin-top:12px;max-width:62ch;color:var(--dim);font-size:16px;line-height:1.65}
-.doc-shot{margin-top:22px;border:1px solid var(--line);border-radius:10px}
-
-.doc-body{margin-top:clamp(22px,3vw,32px);border-top:1px solid var(--line)}
-.dl{display:grid;grid-template-columns:minmax(0,152px) minmax(0,1fr);
-  gap:clamp(14px,3vw,40px);
-  padding:clamp(18px,2.4vw,26px) 0;border-bottom:1px solid var(--line)}
-.dl:last-child{border-bottom:0;padding-bottom:0}
-.dt{color:var(--dim-3);padding-top:3px}
-.dd{min-width:0;color:var(--dim);font-size:16px;line-height:1.72}
-.dd ul{margin:0;padding:0;list-style:none;display:grid;gap:13px}
-.dd li{position:relative;padding-left:22px}
-.dd li::before{content:"";position:absolute;left:0;top:.75em;width:11px;height:1px;background:var(--dim-3)}
-@media (max-width:760px){.dl{grid-template-columns:1fr;gap:11px}.dt{padding-top:0}}
-
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips i{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.05em;
-  color:var(--dim-2);background:rgba(255,255,255,.025);
-  border:1px solid var(--line);border-radius:6px;padding:5px 9px}
-
-.acts-links{display:flex;flex-wrap:wrap;gap:10px}
-.btn,.btn-ghost{display:inline-flex;align-items:center;gap:9px;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
-  padding:12px 20px;border-radius:999px;font-weight:500;
-  transition:transform .3s var(--ease),background-color .3s var(--ease),
-             border-color .3s var(--ease),color .3s var(--ease)}
-.btn{background:var(--paper);color:var(--ink);border:1px solid var(--paper)}
-.btn:hover{transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:var(--paper);border:1px solid var(--line-2)}
-.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.07);border-color:var(--paper)}
-
-/* ---------- pull quote ---------- */
-.quote{margin-top:clamp(64px,10vw,132px);padding:clamp(60px,9vw,120px) 0;
-  text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.quote p{margin:0 auto;max-width:24ch;
-  font-family:var(--serif);font-size:clamp(27px,4.2vw,56px);
-  line-height:1.08;letter-spacing:-.024em}
-.quote cite{display:block;margin-top:26px;font-style:normal;
-  font-family:var(--mono);font-size:10px;letter-spacing:.2em;
-  text-transform:uppercase;color:var(--dim-3)}
-
-/* ---------- appendix: client site index ---------- */
-.appendix{padding-top:clamp(64px,10vw,140px)}
-.sector{display:flex;align-items:center;gap:16px;
-  margin-top:clamp(34px,5vw,56px);color:var(--dim-2)}
-.sector::after{content:"";flex:1;height:1px;background:var(--line)}
-.sitegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(266px,1fr));gap:1px;
-  margin-top:16px;background:var(--line);border:1px solid var(--line);
-  border-radius:14px;overflow:hidden}
-.site{background:var(--ink);padding:clamp(18px,2.2vw,24px);
-  display:flex;flex-direction:column;gap:11px;transition:background-color .3s var(--ease)}
-.site:hover{background:var(--s2)}
-.site h4{font-size:20px;line-height:1.15;letter-spacing:-.012em}
-.site p{flex:1;color:var(--dim);font-size:14.5px;line-height:1.62}
-.site-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding-top:12px;border-top:1px solid var(--line)}
-.site-state{display:inline-flex;align-items:center;gap:7px;
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--dim-2)}
-.site-state::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--dim-3)}
-.site.is-live .site-state{color:var(--paper)}
-.site.is-live .site-state::before{background:var(--amber);box-shadow:0 0 0 3px rgba(221,138,58,.16)}
-.site-visit{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--dim-2);border-bottom:1px solid var(--line-2);
-  padding-bottom:2px;transition:color .25s,border-color .25s}
-.site-visit:hover{color:var(--amber);border-color:var(--amber)}
-.site-stack{font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;color:var(--dim-3)}
-
-/* ---------- fin ---------- */
-.fin{margin-top:clamp(64px,10vw,132px);border-top:1px solid var(--line);
-  padding:clamp(72px,11vw,150px) 0 clamp(52px,7vw,92px);text-align:center}
-.fin-h{font-size:clamp(62px,11vw,146px);line-height:.88;letter-spacing:-.04em}
-.fin-p{margin:clamp(26px,3.6vw,40px) auto 0;max-width:56ch;
-  color:var(--dim);font-size:clamp(16px,1.3vw,18px);line-height:1.72}
-.sig{margin-top:clamp(34px,4.6vw,54px);
-  font-family:var(--script);font-weight:600;color:var(--amber);
-  font-size:clamp(30px,4.4vw,50px);line-height:1.1}
-.sig-role{margin-top:8px;font-family:var(--mono);font-size:10px;letter-spacing:.2em;
-  text-transform:uppercase;color:var(--dim-3)}
-.fin-act{margin-top:clamp(34px,4.6vw,52px);
-  display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-
-.foot{border-top:1px solid var(--line);padding:26px 0 max(26px,env(safe-area-inset-bottom))}
-.foot-in{display:flex;justify-content:space-between;align-items:center;
-  gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;
-  letter-spacing:.13em;text-transform:uppercase;color:var(--dim-3)}
-.foot-in a{transition:color .25s}
-.foot-in a:hover{color:var(--paper)}
-
-/* ---------- motion ---------- */
-@media (prefers-reduced-motion:no-preference){
-  .rv{opacity:0;transform:translateY(24px);
-    transition:opacity .8s var(--ease),transform .8s var(--ease)}
-  .rv.in{opacity:1;transform:none}
-  [data-seq]{opacity:0;transform:translateY(22px);
-    animation:rise .95s var(--ease) forwards}
-  [data-seq="1"]{animation-delay:.06s}
-  [data-seq="2"]{animation-delay:.18s}
-  [data-seq="3"]{animation-delay:.34s}
-  [data-seq="4"]{animation-delay:.48s}
-  [data-seq="5"]{animation-delay:.60s}
+@media(max-width:710px) {
+  html {scroll-padding-top:116px}
+  .wrap {width:calc(100% - 34px)}
+  .mast-inner {display:grid;grid-template-columns:1fr auto;gap:0 12px;padding-top:5px}
+  .mast .control {grid-column:2;grid-row:1}
+  .nav {grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);margin-top:6px}
+  .nav a {min-height:44px;flex:1;padding-inline:7px;font-size:.75rem}
+  .hero {padding:37px 0 30px}
+  h1 {font-size:clamp(2.75rem,9.5vw,4.25rem);text-wrap:wrap}
+  .hero-copy p {margin-bottom:17px}
+  .section-head {align-items:start;flex-direction:column}
+  .featured {grid-template-columns:1fr}
+  .feature .art {aspect-ratio:2.15}
+  .feature h3 {font-size:1.5rem}
+  .mini-title {font-size:clamp(1.25rem,5.6vw,2rem)}
+  .directory {padding-top:49px}
+  .entry {grid-template-columns:minmax(0,1fr);gap:9px;padding:14px 2px 8px}
+  .entry .actions {justify-content:flex-start}
+  .search {width:100%;min-height:42px}
+  .credits {grid-template-columns:1fr;margin-top:42px}
 }
-@keyframes rise{to{opacity:1;transform:none}}
-
-@media print{
-  .bar,.rail,.rv{position:static;opacity:1;transform:none}
-  body{padding-top:0;background:#fff;color:#000}
+@media(max-width:370px) {
+  .mast .control {padding-inline:11px}
+  .footer {align-items:flex-start;flex-direction:column}
 }
+@media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<noscript><style>.rv{opacity:1;transform:none}[data-seq]{opacity:1;transform:none;animation:none}</style></noscript>
-<a class="skip" href="#prologue">Skip to the report</a>
-
-<header class="bar">
-  <a class="brand" href="#top" aria-label="Kunthive Work, top of page">
-    <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 400 400"><path d="M145 95 L185 95 L185 185 L250 120 L285 140 L220 200 L275 255 L245 280 L185 220 L185 305 L145 305 Z"/></svg>
-    </span>
-    <span class="brand-name">Kunthive <i>Work</i></span>
-  </a>
-  <div class="bar-right">
-    <span class="mono bar-meta">Build report &mdash; 2026</span>
-    <a class="bar-cta" href="mailto:hello@kunthive.in">Work with us</a>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="https://kunthive.in/" aria-label="Kunthive home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 400 400"><path d="M145 95 L185 95 L185 185 L250 120 L285 140 L220 200 L275 255 L245 280 L185 220 L185 305 L145 305 Z"/></svg></span> Kunthive</a>
+    <nav class="nav" aria-label="Portfolio"><a href="#selected">Selected work</a><a href="#index">Project index</a><a href="#credits">Credits</a></nav>
+    <a class="control" href="https://kunthive.in/contact.html">Work with us</a>
   </div>
 </header>
-
-<nav class="rail" id="rail" aria-label="Report contents">
-  <div class="rail-in">
-    <a href="#act-websites"><b>Act 01</b> Websites</a>
-    <a href="#act-platforms"><b>Act 02</b> Platforms</a>
-    <a href="#act-products"><b>Act 03</b> Products</a>
-    <a href="#act-labs"><b>Act 04</b> Labs</a>
-    <a href="#act-research"><b>Act 05</b> Research</a>
-    <a href="#site-index"><b>Appendix</b> Sites</a>
-    <a href="#fin">Fin.</a>
-  </div>
-</nav>
-
-<main id="top">
-
-  <!-- ===================== COVER ===================== -->
-  <section class="cover">
-    <div class="wrap">
-      <div class="cover-top mono" data-seq="1">
-        <span>Build report &mdash; 2026</span>
-        <span>Kunthive &middot; Bengaluru, India</span>
-      </div>
-
-      <h1 class="cover-h" data-seq="2">Everything<br />we&rsquo;ve built<em>&mdash; so far.</em></h1>
-
-      <p class="cover-sub" data-seq="3">A small studio in Bengaluru. <b>Websites for
-      businesses</b>, the <b>software those businesses run on</b>, and <b>open-source
-      experiments</b> from the lab. Nothing here is a mock-up. Every live link was checked
-      before this page went out.</p>
-
-      <div class="stats" id="stats" data-seq="4"></div>
+<main id="main" class="wrap">
+  <section class="hero" id="top" aria-labelledby="title">
+    <p class="kicker">Independent digital studio · Bengaluru</p>
+    <h1 id="title">Everything we’ve built.</h1>
+    <div class="hero-copy">
+      <p>What can we build for your business? Explore the websites, operations tools, and open-source projects that show how we work.</p>
+      <a class="control primary" href="#index">Browse projects</a>
     </div>
   </section>
-
-  <!-- ===================== PROLOGUE ===================== -->
-  <section class="prologue" id="prologue" aria-labelledby="prologue-h">
-    <div class="wrap grid2">
-      <p class="mono grid2-label" id="prologue-h">Prologue</p>
-      <div class="prose rv">
-        <p>Kunthive is a small studio in Bengaluru. We build <strong>websites for
-        businesses</strong>, the <strong>software those businesses run on</strong>, and a set of
-        <strong>open-source experiments</strong> that mostly started as problems we hit ourselves.</p>
-
-        <p>You don&rsquo;t need to be technical to read this. The work divides into three honest
-        kinds. The first is a website &mdash; a driving school, a builder, a school, a bakery.
-        Each one starts with a written brief (who buys, what they need to see, what counts as a
-        result) before anyone opens a code editor. The site has to load fast on a cheap phone and
-        be easy for the owner to run without us.</p>
-
-        <p>The second is what sits behind the front door: tracking leads, marking attendance,
-        calculating payroll, chasing renewals. We build those systems too, including
-        <strong>the one that runs our own studio</strong>, which we use every single day and which
-        replaced our Notion workspace entirely.</p>
-
-        <p>The third is Kunthive Labs, where we find out what AI can honestly do. Instead of
-        guessing, we build: a funding database with 14,700 verified deals, a safety test harness
-        for AI agents, a typography search engine. <strong>Most of it is open source</strong>, so
-        you can read the code and judge for yourself rather than take our word for it.</p>
-
-        <p>This report is ordered by distance from a paying client. <em>Act 01 is work someone
-        paid for. Act 05 is work nobody has asked for yet.</em> Anything unfinished is labelled
-        as unfinished, because a list that only shows the wins is not a list worth reading.</p>
-      </div>
+  <section class="section" id="selected" aria-labelledby="selected-title">
+    <div class="section-head"><h2 id="selected-title">Selected work</h2></div>
+    <div class="featured">
+      <article class="feature">
+        <div class="art ravi" aria-hidden="true"><div class="mini"><div class="mini-top"><span>RAVI TEJ</span><span>PROJECTS</span></div><div class="architecture"></div><p class="mini-title">Built<br>to last.</p><div class="mini-line"></div></div></div>
+        <div class="feature-body"><p class="kicker">Construction website</p><h3>Ravi Tej Constructions</h3><p>A project-led company site that gives prospective clients a direct way to enquire.</p><div class="actions" data-feature="ravi-tej-constructions"></div></div>
+      </article>
+      <article class="feature">
+        <div class="art tilak" aria-hidden="true"><div class="mini"><div class="mini-top"><span>TILAK ENGLISH SCHOOL</span><span>EST. 1978</span></div><div class="school-grid"></div><p class="mini-title">A place<br>to learn.</p><div class="mini-line"></div></div></div>
+        <div class="feature-body"><p class="kicker">School website</p><h3>Tilak English School</h3><p>An admissions-first website for a school serving families in Jayanagar since 1978.</p><div class="actions" data-feature="tilak-english-school"></div></div>
+      </article>
+      <article class="feature">
+        <div class="art artha" aria-hidden="true"><div class="mini"><div class="mini-top"><span>ARTHAIVE</span><span>EXPLORE DATA</span></div><div class="bars"><i style="--height:28%"></i><i style="--height:44%"></i><i style="--height:36%"></i><i style="--height:68%"></i><i style="--height:57%"></i><i style="--height:93%"></i></div><p class="mini-title">Follow<br>the funding.</p><div class="mini-line"></div></div></div>
+        <div class="feature-body"><p class="kicker">Open-source data platform</p><h3>Arthaive</h3><p>A source-linked database for exploring startup funding across India.</p><div class="actions" data-feature="arthaive"></div></div>
+      </article>
     </div>
+    <p class="art-note">Project illustrations. Use the website links to see each live site.</p>
   </section>
-
-  <!-- ===================== ACTS (rendered from data) ===================== -->
-  <div id="acts"></div>
-
-  <!-- ===================== APPENDIX ===================== -->
-  <section class="appendix" id="site-index" aria-labelledby="appendix-h">
-    <div class="wrap">
-      <div class="act-head rv">
-        <div class="act-label mono"><b>Appendix</b> <span id="appendix-meta"></span></div>
-        <h2 class="act-h" id="appendix-h">Smaller sites, delivered and accounted for.</h2>
-        <p class="act-p">Business and marketing sites built for clients around Bengaluru and
-        Hyderabad. An amber marker means we confirmed the site is live and reachable today. The
-        rest were delivered and now sit under the client&rsquo;s own hosting arrangement.</p>
-      </div>
-      <div id="siteIndex"></div>
+  <section class="directory" id="index" aria-labelledby="index-title">
+    <div class="section-head"><div><h2 id="index-title">Project index</h2></div><p>Visit a public site or open a project to see its scope, source links, and credits.</p></div>
+    <div class="toolbar" id="toolbar" hidden>
+      <div class="filters" role="group" aria-label="Project category" id="filters"></div>
+      <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr">Search projects</span><input type="search" id="search" placeholder="Search by name or industry"></label>
     </div>
+    <div class="result-options" id="result-options" hidden>
+      <p class="count" id="count" role="status" aria-atomic="true"></p>
+      <label class="availability"><input type="checkbox" id="public-only"> With a public site or demo</label>
+    </div>
+    <div id="results"><article class="entry" data-entry="ravi-tej-constructions"><div><h3>Ravi Tej Constructions</h3><p class="meta"><span>Websites</span><span class="status" data-kind="public">Public website</span></p></div><p>A project-led construction website with a direct enquiry flow.</p><div class="actions"><a class="action visit" href="https://www.ravitejconstructions.com/" aria-label="Visit website for Ravi Tej Constructions (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit website</a><button type="button" class="action" data-project="ravi-tej-constructions" aria-label="Project details for Ravi Tej Constructions">Project details</button></div></article>
+<article class="entry" data-entry="tilak-english-school"><div><h3>Tilak English School</h3><p class="meta"><span>Websites</span><span class="status" data-kind="public">Public website</span></p></div><p>Official site for a Jayanagar school established in 1978.</p><div class="actions"><a class="action visit" href="https://www.tilakschools.com/" aria-label="Visit website for Tilak English School (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit website</a><button type="button" class="action" data-project="tilak-english-school" aria-label="Project details for Tilak English School">Project details</button></div></article>
+<article class="entry" data-entry="navaboks"><div><h3>Navaboks</h3><p class="meta"><span>Software</span><span class="status" data-kind="public">Public demo</span></p></div><p>A mobile-first T-shirt showcase and ordering app with UPI and cash-on-delivery.</p><div class="actions"><a class="action visit" href="https://navaboks.vercel.app" aria-label="Open public demo for Navaboks (opens a new tab)" target="_blank" rel="noopener noreferrer">Open public demo</a><button type="button" class="action" data-project="navaboks" aria-label="Project details for Navaboks">Project details</button></div></article>
+<article class="entry" data-entry="arthaive"><div><h3>Arthaive</h3><p class="meta"><span>Labs</span><span class="status" data-kind="public">Public website</span></p></div><p>A source-linked database for exploring startup funding across India.</p><div class="actions"><a class="action visit" href="https://arthaive.kunthive.in/" aria-label="Visit website for Arthaive (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit website</a><button type="button" class="action" data-project="arthaive" aria-label="Project details for Arthaive">Project details</button></div></article>
+<article class="entry" data-entry="rtn-crm"><div><h3>RTN CRM</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Private platform</span></p></div><p>A construction-firm CRM built as an installable mobile app: attendance, payroll, sites and stock.</p><div class="actions"><button type="button" class="action" data-project="rtn-crm" aria-label="Preview workflow for RTN CRM">Preview workflow</button></div></article>
+<article class="entry" data-entry="tilak-billing"><div><h3>Tilak Billing</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Private platform</span></p></div><p>A school-office tool for fee records, collections, receipts, and exports.</p><div class="actions"><button type="button" class="action" data-project="tilak-billing" aria-label="Preview workflow for Tilak Billing">Preview workflow</button></div></article>
+<article class="entry" data-entry="amici-manufacturing-llp"><div><h3>AMICI Manufacturing LLP</h3><p class="meta"><span>Websites</span><span class="status" data-kind="project">In build</span></p></div><p>A B2B website for a Hyderabad manufacturer of painting and wall-finishing tools.</p><div class="actions"><button type="button" class="action" data-project="amici-manufacturing-llp" aria-label="View project for AMICI Manufacturing LLP">View project</button></div></article>
+<article class="entry" data-entry="varsha-ventures"><div><h3>Varsha Ventures</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Delivered</span></p></div><p>A finance and property portal with a shared admin dashboard.</p><div class="actions"><button type="button" class="action" data-project="varsha-ventures" aria-label="View project for Varsha Ventures">View project</button></div></article>
+<article class="entry" data-entry="kunthive-in"><div><h3>kunthive.in</h3><p class="meta"><span>Websites</span><span class="status" data-kind="public">Public website</span></p></div><p>Our own studio site: hand-written, no framework, no build step.</p><div class="actions"><a class="action visit" href="https://kunthive.in/" aria-label="Visit website for kunthive.in (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit website</a><button type="button" class="action" data-project="kunthive-in" aria-label="Project details for kunthive.in">Project details</button></div></article>
+<article class="entry" data-entry="kunthive-labs"><div><h3>Kunthive Labs</h3><p class="meta"><span>Websites</span><span class="status" data-kind="public">Public website</span></p></div><p>The site for the labs arm: marketing and project showcase, built to be read by AI crawlers.</p><div class="actions"><a class="action visit" href="https://labs.kunthive.in" aria-label="Visit website for Kunthive Labs (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit website</a><button type="button" class="action" data-project="kunthive-labs" aria-label="Project details for Kunthive Labs">Project details</button></div></article>
+<article class="entry" data-entry="kunthive-os"><div><h3>Kunthive OS</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Internal tool</span></p></div><p>An internal workspace for leads, projects, invoices, hosting, and renewals.</p><div class="actions"><button type="button" class="action" data-project="kunthive-os" aria-label="Preview workflow for Kunthive OS">Preview workflow</button></div></article>
+<article class="entry" data-entry="argora"><div><h3>Argora</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Beta</span></p></div><p>A prospecting tool for identifying local businesses and organizing outreach.</p><div class="actions"><a class="action" href="https://github.com/kunthive-Labs/Argora" aria-label="View source for Argora (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="argora" aria-label="Project details for Argora">Project details</button></div></article>
+<article class="entry" data-entry="vartana"><div><h3>Vartana</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Beta</span></p></div><p>A content strategy engine that compiles a 120-day multi-platform calendar from structured data.</p><div class="actions"><button type="button" class="action" data-project="vartana" aria-label="View project for Vartana">View project</button></div></article>
+<article class="entry" data-entry="nomaya"><div><h3>Nomaya</h3><p class="meta"><span>Labs</span><span class="status" data-kind="project">Beta</span></p></div><p>An evaluation suite for testing how AI agents follow financial-services policies.</p><div class="actions"><a class="action" href="https://github.com/kunthive-Labs/Nomaya" aria-label="View source for Nomaya (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="nomaya" aria-label="Project details for Nomaya">Project details</button></div></article>
+<article class="entry" data-entry="saravapos"><div><h3>Saravapos</h3><p class="meta"><span>Labs</span><span class="status" data-kind="project">Released</span></p></div><p>An open protocol for translating an idea between two people’s mental models.</p><div class="actions"><a class="action" href="https://github.com/kunthive-Labs/Saravapos" aria-label="View source for Saravapos (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="saravapos" aria-label="Project details for Saravapos">Project details</button></div></article>
+<article class="entry" data-entry="fontscape"><div><h3>Fontscape</h3><p class="meta"><span>Labs</span><span class="status" data-kind="project">Beta</span></p></div><p>Find a typeface by mood and feel rather than by technical metadata.</p><div class="actions"><a class="action" href="https://github.com/kunthive-Labs/Akshari" aria-label="View source for Fontscape (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="fontscape" aria-label="Project details for Fontscape">Project details</button></div></article>
+<article class="entry" data-entry="marga"><div><h3>Marga</h3><p class="meta"><span>Labs</span><span class="status" data-kind="project">Released</span></p></div><p>One terminal app for several chat networks: Discord and Matrix in a single TUI.</p><div class="actions"><a class="action" href="https://github.com/kunthive-Labs/Margana" aria-label="View source for Marga (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="marga" aria-label="Project details for Marga">Project details</button></div></article>
+<article class="entry" data-entry="yantra"><div><h3>Yantra</h3><p class="meta"><span>Research</span><span class="status" data-kind="project">Prototype</span></p></div><p>A prototype for planning and running AI-assisted tasks locally.</p><div class="actions"><button type="button" class="action" data-project="yantra" aria-label="View project for Yantra">View project</button></div></article>
+<article class="entry" data-entry="milk-road-pro-archive"><div><h3>Milk Road Pro Archive</h3><p class="meta"><span>References</span><span class="status" data-kind="project">Independent archive</span></p></div><p>A free, searchable archive of 126+ crypto research reports.</p><div class="actions"><a class="action" href="https://github.com/Kunthive/Milk-Road" aria-label="View source for Milk Road Pro Archive (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="milk-road-pro-archive" aria-label="Project details for Milk Road Pro Archive">Project details</button></div></article>
+<article class="entry" data-entry="slr-driving-school"><div><h3>SLR Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="public">Public demo</span></p></div><p>SEO-first site with courses, gallery, FAQ and contact.</p><div class="actions"><a class="action visit" href="https://slr-cyan.vercel.app" aria-label="Open public demo for SLR Driving School (opens a new tab)" target="_blank" rel="noopener noreferrer">Open public demo</a><button type="button" class="action" data-project="slr-driving-school" aria-label="Project details for SLR Driving School">Project details</button></div></article>
+<article class="entry" data-entry="sri-basaveshwara-driving-school"><div><h3>Sri Basaveshwara Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Dommasandra school with FC fee schedule and a Kannada variant.</p><div class="actions"><button type="button" class="action" data-project="sri-basaveshwara-driving-school" aria-label="View project for Sri Basaveshwara Driving School">View project</button></div></article>
+<article class="entry" data-entry="shariff-driving-school"><div><h3>Shariff Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>RTO-services consultancy; pre-rendered service pages from a Node generator.</p><div class="actions"><button type="button" class="action" data-project="shariff-driving-school" aria-label="View project for Shariff Driving School">View project</button></div></article>
+<article class="entry" data-entry="shree-siddhi-vinayaka-driving-school"><div><h3>Shree Siddhi Vinayaka Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Lightweight marketing site for a Jayanagar car driving school.</p><div class="actions"><button type="button" class="action" data-project="shree-siddhi-vinayaka-driving-school" aria-label="View project for Shree Siddhi Vinayaka Driving School">View project</button></div></article>
+<article class="entry" data-entry="sridhara-motor-driving-school"><div><h3>Sridhara Motor Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>One-page site for Austin Town, with gallery, map embed and click-to-call.</p><div class="actions"><button type="button" class="action" data-project="sridhara-motor-driving-school" aria-label="View project for Sridhara Motor Driving School">View project</button></div></article>
+<article class="entry" data-entry="pranav-motor-driving-school"><div><h3>Pranav Motor Driving School</h3><p class="meta"><span>Driving Schools &amp; RTO Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>One-page Jayanagar site with gallery lightbox and click-to-call.</p><div class="actions"><button type="button" class="action" data-project="pranav-motor-driving-school" aria-label="View project for Pranav Motor Driving School">View project</button></div></article>
+<article class="entry" data-entry="j-m-public-english-high-school"><div><h3>J.M Public English High School</h3><p class="meta"><span>Education</span><span class="status" data-kind="public">Public demo</span></p></div><p>Official school site with an EmailJS contact form.</p><div class="actions"><a class="action visit" href="https://jms-gilt.vercel.app" aria-label="Open public demo for J.M Public English High School (opens a new tab)" target="_blank" rel="noopener noreferrer">Open public demo</a><button type="button" class="action" data-project="j-m-public-english-high-school" aria-label="Project details for J.M Public English High School">Project details</button></div></article>
+<article class="entry" data-entry="sanjeevini-builders"><div><h3>Sanjeevini Builders</h3><p class="meta"><span>Construction, Interiors &amp; Property</span><span class="status" data-kind="project">Under maintenance</span></p></div><p>Real-estate and builders site for Sanjeevini Services Pvt Ltd.</p><div class="actions"><button type="button" class="action" data-project="sanjeevini-builders" aria-label="View project for Sanjeevini Builders">View project</button></div></article>
+<article class="entry" data-entry="vinayaka-premium-aluminium-interiors"><div><h3>Vinayaka Premium Aluminium Interiors</h3><p class="meta"><span>Construction, Interiors &amp; Property</span><span class="status" data-kind="project">Delivered</span></p></div><p>Marketing site for an aluminium interiors fabricator.</p><div class="actions"><button type="button" class="action" data-project="vinayaka-premium-aluminium-interiors" aria-label="View project for Vinayaka Premium Aluminium Interiors">View project</button></div></article>
+<article class="entry" data-entry="blissfull-bites"><div><h3>Blissfull Bites</h3><p class="meta"><span>Retail, Food &amp; Local Services</span><span class="status" data-kind="public">Public demo</span></p></div><p>Homemade bakery site with an animated, responsive storefront.</p><div class="actions"><a class="action visit" href="https://blissfull-bites-lemon.vercel.app" aria-label="Open public demo for Blissfull Bites (opens a new tab)" target="_blank" rel="noopener noreferrer">Open public demo</a><button type="button" class="action" data-project="blissfull-bites" aria-label="Project details for Blissfull Bites">Project details</button></div></article>
+<article class="entry" data-entry="kodak-smile-photo-express"><div><h3>Kodak Smile Photo Express</h3><p class="meta"><span>Retail, Food &amp; Local Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Photo studio and print-service marketing site.</p><div class="actions"><button type="button" class="action" data-project="kodak-smile-photo-express" aria-label="View project for Kodak Smile Photo Express">View project</button></div></article>
+<article class="entry" data-entry="ohh-wow-spa"><div><h3>Ohh Wow Spa</h3><p class="meta"><span>Retail, Food &amp; Local Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Spa and wellness marketing site.</p><div class="actions"><button type="button" class="action" data-project="ohh-wow-spa" aria-label="View project for Ohh Wow Spa">View project</button></div></article>
+<article class="entry" data-entry="vijay-lakshmi-studio"><div><h3>Vijay Lakshmi Studio</h3><p class="meta"><span>Retail, Food &amp; Local Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Studio business site.</p><div class="actions"><button type="button" class="action" data-project="vijay-lakshmi-studio" aria-label="View project for Vijay Lakshmi Studio">View project</button></div></article>
+<article class="entry" data-entry="tamotion"><div><h3>Tamotion</h3><p class="meta"><span>Professional &amp; B2B Services</span><span class="status" data-kind="public">Public demo</span></p></div><p>Marketing site for a digital solutions studio.</p><div class="actions"><a class="action visit" href="https://tamotion.vercel.app" aria-label="Open public demo for Tamotion (opens a new tab)" target="_blank" rel="noopener noreferrer">Open public demo</a><button type="button" class="action" data-project="tamotion" aria-label="Project details for Tamotion">Project details</button></div></article>
+<article class="entry" data-entry="krsna-legal"><div><h3>KRSNA Legal</h3><p class="meta"><span>Professional &amp; B2B Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>Site for a Bengaluru legal practice.</p><div class="actions"><button type="button" class="action" data-project="krsna-legal" aria-label="View project for KRSNA Legal">View project</button></div></article>
+<article class="entry" data-entry="core-it-solutions"><div><h3>Core IT Solutions</h3><p class="meta"><span>Professional &amp; B2B Services</span><span class="status" data-kind="project">Delivered</span></p></div><p>IT equipment rentals and support services in Bangalore.</p><div class="actions"><button type="button" class="action" data-project="core-it-solutions" aria-label="View project for Core IT Solutions">View project</button></div></article>
+<article class="entry" data-entry="kairoscv"><div><h3>KairosCV</h3><p class="meta"><span>Software</span><span class="status" data-kind="project">Independent project</span></p></div><p>An AI-assisted résumé editor and PDF generator.</p><div class="actions"><a class="action" href="https://github.com/8harath/KairosCV" aria-label="View source for KairosCV (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="kairoscv" aria-label="Project details for KairosCV">Project details</button></div></article>
+<article class="entry" data-entry="genxreality"><div><h3>GenXReality</h3><p class="meta"><span>Education</span><span class="status" data-kind="project">Concept site</span></p></div><p>A concept website for an immersive education experience.</p><div class="actions"><a class="action" href="https://github.com/8harath/GenXReality" aria-label="View source for GenXReality (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="genxreality" aria-label="Project details for GenXReality">Project details</button></div></article>
+<article class="entry" data-entry="hysteresis"><div><h3>HYSTERESIS</h3><p class="meta"><span>Research</span><span class="status" data-kind="project">Associated research</span></p></div><p>An experiment on how language-model answers change under conversational pressure.</p><div class="actions"><a class="action" href="https://github.com/OeranHQ/HYSTEREIS" aria-label="View source for HYSTERESIS (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="hysteresis" aria-label="Project details for HYSTERESIS">Project details</button></div></article>
+<article class="entry" data-entry="nivakyo"><div><h3>Nivakyo</h3><p class="meta"><span>Research</span><span class="status" data-kind="project">Associated research</span></p></div><p>An evaluation of how AI agents communicate uncertainty after ambiguous tool results.</p><div class="actions"><a class="action" href="https://github.com/OeranHQ/nivakyo" aria-label="View source for Nivakyo (opens a new tab)" target="_blank" rel="noopener noreferrer">View source</a><button type="button" class="action" data-project="nivakyo" aria-label="Project details for Nivakyo">Project details</button></div></article>
+<article class="entry" data-entry="hallmark"><div><h3>Hallmark</h3><p class="meta"><span>References</span><span class="status" data-kind="public">Third-party resource</span></p></div><p>An open design tool for AI coding assistants.</p><div class="actions"><a class="action visit" href="https://www.usehallmark.com/" aria-label="Visit original for Hallmark (opens a new tab)" target="_blank" rel="noopener noreferrer">Visit original</a><button type="button" class="action" data-project="hallmark" aria-label="Project details for Hallmark">Project details</button></div></article></div>
+    <div id="empty" class="empty" hidden><p>No projects match these filters.</p><button type="button" class="action" id="reset">Reset filters</button></div>
   </section>
-
-  <!-- ===================== FIN ===================== -->
-  <section class="fin" id="fin">
-    <div class="wrap">
-      <h2 class="fin-h rv">Fin.</h2>
-      <p class="fin-p rv">Have something that needs building? Tell us the problem in plain
-      words. If we think it isn&rsquo;t worth building, we&rsquo;ll say so &mdash; that
-      conversation is free either way. Half the things on this page started exactly like that.</p>
-      <p class="sig rv">The Kunthive team</p>
-      <p class="sig-role rv">Bengaluru, India</p>
-      <div class="fin-act rv">
-        <a class="btn" href="mailto:hello@kunthive.in">Email us &rarr;</a>
-        <a class="btn-ghost" href="https://kunthive.in/" target="_blank" rel="noopener">The studio &rarr;</a>
-      </div>
-    </div>
+  <section class="credits" id="credits" aria-labelledby="credits-title">
+    <h2 id="credits-title">Credits</h2>
+    <p>Project details identify the work Kunthive built and credit independent creators, research contributors, and original publishers where applicable.</p>
   </section>
-
-  <footer class="foot">
-    <div class="wrap foot-in">
-      <span>&copy; 2026 Kunthive &middot; Bengaluru, India</span>
-      <a href="mailto:hello@kunthive.in">hello@kunthive.in</a>
-    </div>
-  </footer>
+  <footer class="footer"><a class="brand" href="https://kunthive.in/">Kunthive</a><a class="text-link" href="mailto:hello@kunthive.in">hello@kunthive.in</a></footer>
 </main>
-
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-top"><p class="kicker" id="detail-meta"></p><form method="dialog"><button class="control close" autofocus>Close</button></form></div>
+  <h2 id="detail-title"></h2>
+  <div id="detail-body"></div>
+</dialog>
+<script type="application/json" id="project-data">[{"id": "ravi-tej-constructions", "name": "Ravi Tej Constructions", "category": "Websites", "status": "Public website", "summary": "A project-led construction website with a direct enquiry flow.", "url": "https://www.ravitejconstructions.com/", "urlLabel": "Visit website", "repo": null, "problem": "A construction firm winning work by word of mouth, with nothing online to point a prospective client at when they asked what have you built.", "details": ["Built a project-led site: completed work first, credentials second, sales copy last.", "Enquiry form wired to email delivery so leads land in the inbox without any backend to maintain.", "Followed up the build with a written SEO and improvement report rather than handing over and walking away.", "The same client later got a full internal CRM. See RTN CRM below."], "stack": ["Next.js 14", "TypeScript", "Tailwind", "shadcn/ui", "EmailJS"], "sector": "", "credit": null, "note": null, "search": "ravi tej constructions websites public website a project-led construction website with a direct enquiry flow.  next.js 14 typescript tailwind shadcn/ui emailjs"}, {"id": "tilak-english-school", "name": "Tilak English School", "category": "Websites", "status": "Public website", "summary": "Official site for a Jayanagar school established in 1978.", "url": "https://www.tilakschools.com/", "urlLabel": "Visit website", "repo": null, "problem": "A school with almost fifty years of history and no way for a parent researching admissions to find out anything about it.", "details": ["Built the site around the admissions decision: what a parent needs to know, in the order they ask it.", "Next.js 16 with React 19 and Tailwind v4, PWA-ready so it behaves well on the phones parents actually use.", "Running on the school’s own domain."], "stack": ["Next.js 16", "React 19", "Tailwind v4", "PWA"], "sector": "", "credit": null, "note": null, "search": "tilak english school websites public website official site for a jayanagar school established in 1978.  next.js 16 react 19 tailwind v4 pwa"}, {"id": "navaboks", "name": "Navaboks", "category": "Software", "status": "Public demo", "summary": "A mobile-first T-shirt showcase and ordering app with UPI and cash-on-delivery.", "url": "https://navaboks.vercel.app", "urlLabel": "Open public demo", "repo": null, "problem": "Selling apparel in India through a generic storefront means paying for a payment stack that ignores how people actually pay: UPI, or cash when the parcel arrives.", "details": ["Mobile-first ordering flow built for the phone, not scaled down from a desktop layout.", "UPI and cash-on-delivery checkout rather than a card-first gateway.", "React front end with an Express API and Drizzle over Postgres."], "stack": ["React", "Express", "Drizzle", "PostgreSQL", "UPI + COD"], "sector": "", "credit": null, "note": null, "search": "navaboks software public demo a mobile-first t-shirt showcase and ordering app with upi and cash-on-delivery.  react express drizzle postgresql upi + cod"}, {"id": "arthaive", "name": "Arthaive", "category": "Labs", "status": "Public website", "summary": "A source-linked database for exploring startup funding across India.", "url": "https://arthaive.kunthive.in/", "urlLabel": "Visit website", "repo": "https://github.com/kunthive-Labs/Arthaive", "problem": "Startup funding data for India sits behind Tracxn and Crunchbase paywalls. Founders, students and journalists who need it most cannot get to it.", "details": ["14,700+ funding records spanning 2005 to 2026, each one verified and linked back to the original source.", "Explore and filter by sector, stage, city, amount and date; analytics dashboard with trends, sector breakdowns, stage funnels, investor leaderboards and an India choropleth.", "Investor profiles with deal history and co-investor networks, plus per-sector deep dives and generated weekly and monthly reports.", "Natural-language search that falls back to deterministic filtering when no AI key is configured. The site never depends on a model being available.", "A public versioned REST API with keys and rate limits, and an admin pipeline for review, sourcing and bulk import.", "Open source: code under AGPL-3.0, data under CC BY-SA 4.0."], "stack": ["Next.js 16", "TypeScript", "Supabase", "Tailwind", "Public API", "AGPL-3.0"], "sector": "", "credit": null, "note": null, "search": "arthaive labs public website a source-linked database for exploring startup funding across india.  next.js 16 typescript supabase tailwind public api agpl-3.0"}, {"id": "rtn-crm", "name": "RTN CRM", "category": "Software", "status": "Private platform", "summary": "A construction-firm CRM built as an installable mobile app: attendance, payroll, sites and stock.", "url": null, "urlLabel": null, "repo": null, "problem": "Construction runs on site, not at a desk. Attendance was on paper, payroll was calculated by hand from that paper, and material stock lived in someone’s memory.", "details": ["Workers check in from their own phones with geo-location and a selfie, geofenced to the site. Supervisors can also mark a roster manually.", "Payroll computes itself from the attendance records, removing the manual step where errors and disputes came from.", "Role-aware app: admin, site supervisor and worker each see a different navigation and permission set.", "Material inventory with stock movements, task board, expenses, invoices and a document and site-photo store.", "Shipped as a PWA: it installs to the home screen, works offline as an app shell, built for one hand on a construction site."], "stack": ["Next.js 14", "Tailwind v4", "shadcn/ui", "Supabase", "Recharts", "PWA"], "sector": "", "credit": null, "note": "The walkthrough uses illustrative information. Employee records and the sign-in area are private.", "search": "rtn crm software private platform a construction-firm crm built as an installable mobile app: attendance, payroll, sites and stock.  next.js 14 tailwind v4 shadcn/ui supabase recharts pwa"}, {"id": "tilak-billing", "name": "Tilak Billing", "category": "Software", "status": "Private platform", "summary": "A school-office tool for fee records, collections, receipts, and exports.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Staff record fee collections against student records.", "Approved staff can issue two-copy A4 receipts.", "Administrators can review collection reports and export records to Excel."], "stack": ["Fee collections", "A4 receipts", "Excel exports"], "sector": "", "credit": null, "note": "The walkthrough uses illustrative information. Student records remain private.", "search": "tilak billing software private platform a school-office tool for fee records, collections, receipts, and exports.  fee collections a4 receipts excel exports"}, {"id": "amici-manufacturing-llp", "name": "AMICI Manufacturing LLP", "category": "Websites", "status": "In build", "summary": "A B2B website for a Hyderabad manufacturer of painting and wall-finishing tools.", "url": null, "urlLabel": null, "repo": null, "problem": "AMICI sold through IndiaMART and a paper brochure. Trade buyers (hardware stores, paint shops, stockists) had no way to check the range, pack quantities or availability without calling.", "details": ["Ran a full discovery pass and wrote a designer + developer brief before any code: business facts, audience, verified SKUs, and an explicit list of items the client had to confirm.", "Structured the site around how trade buyers actually decide (product specs, pack sizes, materials) instead of decorative brand storytelling.", "Built as a statically exported Next.js site so it loads fast on weak mobile connections and stays cheap to host.", "Enquiry routed to a quote request rather than a generic contact form."], "stack": ["Next.js", "Static export", "Product catalog", "Quote flow", "Local SEO"], "sector": "", "credit": null, "note": "The current build is listed as in progress. A public launch URL is pending.", "search": "amici manufacturing llp websites in build a b2b website for a hyderabad manufacturer of painting and wall-finishing tools.  next.js static export product catalog quote flow local seo"}, {"id": "varsha-ventures", "name": "Varsha Ventures", "category": "Software", "status": "Delivered", "summary": "A finance and property portal with a shared admin dashboard.", "url": null, "urlLabel": null, "repo": null, "problem": "One business running two very different lines (finance and real estate) with enquiries arriving by phone and nothing tracking which lead came from where.", "details": ["Public forms for both service lines feeding one internal pipeline.", "Admin dashboard for managing leads and property listings without touching code.", "Firebase and Firestore so the client owns the data and the running cost stays near zero at their volume."], "stack": ["Next.js", "React 19", "Firebase", "Firestore"], "sector": "", "credit": null, "note": "The public launch URL is pending. The walkthrough uses illustrative information.", "search": "varsha ventures software delivered a finance and property portal with a shared admin dashboard.  next.js react 19 firebase firestore"}, {"id": "kunthive-in", "name": "kunthive.in", "category": "Websites", "status": "Public website", "summary": "Our own studio site: hand-written, no framework, no build step.", "url": "https://kunthive.in/", "urlLabel": "Visit website", "repo": null, "problem": "Most studio sites are heavy React builds that take three seconds to show a sentence. We wanted ours to be the proof of the argument we make to clients.", "details": ["Static HTML and CSS, no framework, no bundler. The page is what the browser gets.", "Full structured data (Organization, ProfessionalService, offers) so search engines and AI crawlers read the business correctly.", "Dark and light themes with the choice remembered, and a grid-based visual system used across every page.", "llms.txt and ai.txt published so language models can cite the studio accurately."], "stack": ["HTML", "CSS", "JavaScript", "Schema.org", "Cloudflare Pages"], "sector": "", "credit": null, "note": null, "search": "kunthive.in websites public website our own studio site: hand-written, no framework, no build step.  html css javascript schema.org cloudflare pages"}, {"id": "kunthive-labs", "name": "Kunthive Labs", "category": "Websites", "status": "Public website", "summary": "The site for the labs arm: marketing and project showcase, built to be read by AI crawlers.", "url": "https://labs.kunthive.in", "urlLabel": "Visit website", "repo": "https://github.com/kunthive-Labs/Webpage", "problem": "The labs work needed a home of its own. The studio site sells services; the lab projects are a different audience of developers, founders and researchers who want to see the actual products.", "details": ["React 19 with Vite and Tailwind v4, deployed on Vercel.", "Explicitly optimised for AI crawlers as well as search engines, so the projects get described accurately when a model is asked about them.", "Doubles as a marketing site and a project showcase for the open-source work."], "stack": ["React 19", "Vite", "Tailwind v4", "TypeScript", "Vercel"], "sector": "", "credit": null, "note": null, "search": "kunthive labs websites public website the site for the labs arm: marketing and project showcase, built to be read by ai crawlers.  react 19 vite tailwind v4 typescript vercel"}, {"id": "kunthive-os", "name": "Kunthive OS", "category": "Software", "status": "Internal tool", "summary": "An internal workspace for leads, projects, invoices, hosting, and renewals.", "url": null, "urlLabel": null, "repo": null, "problem": "A web studio’s real data is a chain: scraped lead → client → project → domain → hosting → deployment → renewal. Kept in Notion, that chain breaks. Renewals get missed, money owed goes untracked, nobody knows which domain expires next.", "details": ["One source of truth across the whole chain, with an 18-table Postgres schema, row-level security, triggers and money views.", "Dashboard with live KPIs, alerts, hot leads and activity; a Kanban pipeline; client profiles that pull money, projects, domains and timeline into one screen.", "Money module tracking collected, outstanding and overdue against invoices and payments.", "Domain and hosting tracking with expiry and SSL monitoring, the thing most studios lose clients over.", "Invite-only auth, deployed on Cloudflare Workers."], "stack": ["Next.js 15", "React 19", "TypeScript", "Supabase", "Cloudflare Workers", "Tailwind"], "sector": "", "credit": null, "note": "This is an internal studio tool. The walkthrough uses illustrative information.", "search": "kunthive os software internal tool an internal workspace for leads, projects, invoices, hosting, and renewals.  next.js 15 react 19 typescript supabase cloudflare workers tailwind"}, {"id": "argora", "name": "Argora", "category": "Software", "status": "Beta", "summary": "A prospecting tool for identifying local businesses and organizing outreach.", "url": null, "urlLabel": null, "repo": "https://github.com/kunthive-Labs/Argora", "problem": null, "details": ["Organizes local business prospects and competitor context.", "Exports ranked prospects to the studio’s internal pipeline.", "Keeps outreach drafts, contact history, and follow-ups in one workflow."], "stack": ["Python", "FastAPI", "Playwright", "Supabase", "Open source"], "sector": "", "credit": null, "note": null, "search": "argora software beta a prospecting tool for identifying local businesses and organizing outreach.  python fastapi playwright supabase open source"}, {"id": "vartana", "name": "Vartana", "category": "Software", "status": "Beta", "summary": "A content strategy engine that compiles a 120-day multi-platform calendar from structured data.", "url": null, "urlLabel": null, "repo": null, "problem": "Posting consistently across Instagram, LinkedIn and X means writing hundreds of assets. Doing that in a document turns into chaos by week three.", "details": ["Content lives as structured JSON batches, not prose: captions, alt text, image prompts and hooks per platform.", "A Python pipeline compiles those batches into Markdown and HTML calendars covering 120 days across two volumes.", "Override files let a single day be rewritten without touching or rebuilding everything else.", "A neo-brutalist dashboard to browse brand context, growth playbook and calendars, with copy-to-clipboard on every prompt and caption."], "stack": ["Python", "JSON pipeline", "Vanilla JS", "Cloudflare Pages"], "sector": "", "credit": null, "note": "This listing includes a project walkthrough. A public product URL is pending.", "search": "vartana software beta a content strategy engine that compiles a 120-day multi-platform calendar from structured data.  python json pipeline vanilla js cloudflare pages"}, {"id": "nomaya", "name": "Nomaya", "category": "Labs", "status": "Beta", "summary": "An evaluation suite for testing how AI agents follow financial-services policies.", "url": null, "urlLabel": null, "repo": "https://github.com/kunthive-Labs/Nomaya", "problem": "Generic LLM evaluations measure whether a model sounds good. The failures that matter in regulated work are specific: leaking nonpublic personal information, skipping a required Truth-in-Lending disclosure, a UDAAP-deceptive line about fees, acting on a transfer without authorisation.", "details": ["Runs an AI agent through regulation-mapped scenarios in a sandbox and checks its behaviour against named obligations: GLBA, UDAAP, Reg Z, Reg E, FCRA, ECOA, SR 11-7, NYDFS 500, EU AI Act, DORA.", "Provider-agnostic: the agent under test and the LLM judge can be OpenAI, Anthropic, Google, Mistral, Cohere, Groq or a local model through Ollama.", "Combines a deterministic rules engine and PII detector with an LLM judge, so findings do not rest on a model’s opinion alone.", "Runs fully offline in deterministic mock mode with no API keys, which makes it usable in CI.", "Outputs HTML and JSON reports plus a dashboard."], "stack": ["Python 3.12", "LiteLLM", "Next.js dashboard", "Rules engine", "Open source"], "sector": "", "credit": null, "note": null, "search": "nomaya labs beta an evaluation suite for testing how ai agents follow financial-services policies.  python 3.12 litellm next.js dashboard rules engine open source"}, {"id": "saravapos", "name": "Saravapos", "category": "Labs", "status": "Released", "summary": "An open protocol for translating an idea between two people’s mental models.", "url": null, "urlLabel": null, "repo": "https://github.com/kunthive-Labs/Saravapos", "problem": "Every explanation rides on shared metaphors. A chess coach says sacrifice a pawn for positional advantage and another chess player nods, while a Formula 1 fan hears nothing. The facts are fine; the mental model behind them is missing.", "details": ["A person’s worldview (expertise, preferred analogies, cognitive style, cultural references) is written as a small YAML profile.", "Given a from and a to profile, it rewrites content so the metaphors land while the facts stay intact.", "Protocol-first: a JSON Schema defines what a profile is, so anyone can implement against it independently.", "Local-first: profiles are plain files you own, no accounts, no servers, no telemetry.", "Published as a CLI and an SDK on npm, working with Anthropic, OpenAI or a local Ollama model. MIT licensed."], "stack": ["TypeScript", "JSON Schema", "npm CLI + SDK", "Multi-provider LLM", "MIT"], "sector": "", "credit": null, "note": null, "search": "saravapos labs released an open protocol for translating an idea between two people’s mental models.  typescript json schema npm cli + sdk multi-provider llm mit"}, {"id": "fontscape", "name": "Fontscape", "category": "Labs", "status": "Beta", "summary": "Find a typeface by mood and feel rather than by technical metadata.", "url": null, "urlLabel": null, "repo": "https://github.com/kunthive-Labs/Akshari", "problem": "Font libraries let you filter by weight, width and classification. Nobody chooses a typeface that way. They choose it because it feels editorial, or industrial, or warm.", "details": ["Semantic discovery over Google Fonts using image, semantic and geometric embeddings stored in Postgres with pgvector.", "A repeatable Python pipeline handles ingestion, deterministic OpenType metrics, specimen rendering, fixed-vocabulary tagging with Claude, and CLIP embeddings.", "Discovery interface with a live preview sandbox, facet filters, a compare tray, export actions and a proper mobile layout.", "Ships as Docker Compose with security headers, request-size limits, per-IP throttling, structured logs and health endpoints, built to actually be self-hosted, not just demoed."], "stack": ["React", "Fastify", "PostgreSQL + pgvector", "CLIP embeddings", "Docker", "MIT"], "sector": "", "credit": null, "note": null, "search": "fontscape labs beta find a typeface by mood and feel rather than by technical metadata.  react fastify postgresql + pgvector clip embeddings docker mit"}, {"id": "marga", "name": "Marga", "category": "Labs", "status": "Released", "summary": "One terminal app for several chat networks: Discord and Matrix in a single TUI.", "url": null, "urlLabel": null, "repo": "https://github.com/kunthive-Labs/Margana", "problem": "Chat lives in separate heavy desktop clients. A terminal-native client exists for some networks, but not one that speaks several at once without breaking a platform’s rules.", "details": ["A pluggable network adapter model: the interface consumes one unified event stream and never sees protocol-specific wire formats.", "Matrix connects directly to the homeserver via mautrix-go, with end-to-end encrypted rooms transparently decrypted and encrypted, keys stored locally and spaces surfaced as servers.", "Discord goes through a server-side bot and webhook relay, because driving a user account against Discord’s gateway violates their terms. The design keeps the user’s account compliant.", "Built in Go with Bubble Tea; access tokens live in the OS keyring, not a config file.", "Installable via Homebrew with a zero-setup demo mode."], "stack": ["Go", "Bubble Tea", "mautrix", "Olm/Megolm E2EE", "Homebrew", "Apache-2.0"], "sector": "", "credit": null, "note": null, "search": "marga labs released one terminal app for several chat networks: discord and matrix in a single tui.  go bubble tea mautrix olm/megolm e2ee homebrew apache-2.0"}, {"id": "yantra", "name": "Yantra", "category": "Research", "status": "Prototype", "summary": "A prototype for planning and running AI-assisted tasks locally.", "url": null, "urlLabel": null, "repo": null, "problem": "Most AI tooling sends everything to a frontier model, which is expensive, slow, and hands your data to a third party for tasks that plain code could do perfectly.", "details": ["Takes a request in plain language, turns it into a structured previewable plan, and executes it with the cheapest component that can be trusted: deterministic code first, a small local model second, a frontier model only when genuinely needed.", "Every result is verified before it counts as done, with a dry-run preview, an undo journal and a JSONL decision log.", "Sandboxed in code, not by convention. Every executor resolves and validates paths against the project root and refuses anything that escapes it.", "Two front-ends over one engine: a developer terminal mode showing plans, diffs and output, and a planned non-technical mode where every action is preview, confirm, undo.", "Continues the earlier Yukti prototype, which established the seven-phase plan and the core engine."], "stack": ["Python", "Ollama", "Deterministic executors", "Undo journal"], "sector": "", "credit": null, "note": null, "search": "yantra research prototype a prototype for planning and running ai-assisted tasks locally.  python ollama deterministic executors undo journal"}, {"id": "milk-road-pro-archive", "name": "Milk Road Pro Archive", "category": "References", "status": "Independent archive", "summary": "A free, searchable archive of 126+ crypto research reports.", "url": null, "urlLabel": null, "repo": "https://github.com/Kunthive/Milk-Road", "problem": null, "details": ["Built full-text search for a Markdown-based archive.", "Added static generation, responsive layouts, and a contact form."], "stack": ["Next.js 16", "TypeScript", "Markdown", "Static generation"], "sector": "", "credit": "Archive interface by the repository contributors. Original research by Milk Road.", "note": "Source material is credited to Milk Road. The archive is an independent implementation.", "search": "milk road pro archive references independent archive a free, searchable archive of 126+ crypto research reports.  next.js 16 typescript markdown static generation"}, {"id": "slr-driving-school", "name": "SLR Driving School", "category": "Websites", "status": "Public demo", "summary": "SEO-first site with courses, gallery, FAQ and contact.", "url": "https://slr-cyan.vercel.app", "urlLabel": "Open public demo", "repo": null, "problem": null, "details": ["SEO-first site with courses, gallery, FAQ and contact."], "stack": ["Next.js 16", "React 19", "Tailwind"], "sector": "Driving Schools & RTO Services", "credit": null, "note": null, "search": "slr driving school websites public demo seo-first site with courses, gallery, faq and contact. driving schools & rto services next.js 16 react 19 tailwind"}, {"id": "sri-basaveshwara-driving-school", "name": "Sri Basaveshwara Driving School", "category": "Websites", "status": "Delivered", "summary": "Dommasandra school with FC fee schedule and a Kannada variant.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Dommasandra school with FC fee schedule and a Kannada variant."], "stack": ["Next.js 14", "CSS Modules"], "sector": "Driving Schools & RTO Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "sri basaveshwara driving school websites delivered dommasandra school with fc fee schedule and a kannada variant. driving schools & rto services next.js 14 css modules"}, {"id": "shariff-driving-school", "name": "Shariff Driving School", "category": "Websites", "status": "Delivered", "summary": "RTO-services consultancy; pre-rendered service pages from a Node generator.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["RTO-services consultancy; pre-rendered service pages from a Node generator."], "stack": ["Static", "Node generator", "Vercel"], "sector": "Driving Schools & RTO Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "shariff driving school websites delivered rto-services consultancy; pre-rendered service pages from a node generator. driving schools & rto services static node generator vercel"}, {"id": "shree-siddhi-vinayaka-driving-school", "name": "Shree Siddhi Vinayaka Driving School", "category": "Websites", "status": "Delivered", "summary": "Lightweight marketing site for a Jayanagar car driving school.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Lightweight marketing site for a Jayanagar car driving school."], "stack": ["HTML", "CSS", "Vanilla JS"], "sector": "Driving Schools & RTO Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "shree siddhi vinayaka driving school websites delivered lightweight marketing site for a jayanagar car driving school. driving schools & rto services html css vanilla js"}, {"id": "sridhara-motor-driving-school", "name": "Sridhara Motor Driving School", "category": "Websites", "status": "Delivered", "summary": "One-page site for Austin Town, with gallery, map embed and click-to-call.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["One-page site for Austin Town, with gallery, map embed and click-to-call."], "stack": ["HTML", "CSS", "Vanilla JS"], "sector": "Driving Schools & RTO Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "sridhara motor driving school websites delivered one-page site for austin town, with gallery, map embed and click-to-call. driving schools & rto services html css vanilla js"}, {"id": "pranav-motor-driving-school", "name": "Pranav Motor Driving School", "category": "Websites", "status": "Delivered", "summary": "One-page Jayanagar site with gallery lightbox and click-to-call.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["One-page Jayanagar site with gallery lightbox and click-to-call."], "stack": ["HTML", "CSS", "Vanilla JS"], "sector": "Driving Schools & RTO Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "pranav motor driving school websites delivered one-page jayanagar site with gallery lightbox and click-to-call. driving schools & rto services html css vanilla js"}, {"id": "j-m-public-english-high-school", "name": "J.M Public English High School", "category": "Websites", "status": "Public demo", "summary": "Official school site with an EmailJS contact form.", "url": "https://jms-gilt.vercel.app", "urlLabel": "Open public demo", "repo": null, "problem": null, "details": ["Official school site with an EmailJS contact form."], "stack": ["Next.js 16", "React 19", "Tailwind"], "sector": "Education", "credit": null, "note": null, "search": "j.m public english high school websites public demo official school site with an emailjs contact form. education next.js 16 react 19 tailwind"}, {"id": "sanjeevini-builders", "name": "Sanjeevini Builders", "category": "Websites", "status": "Under maintenance", "summary": "Real-estate and builders site for Sanjeevini Services Pvt Ltd.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Real-estate and builders site for Sanjeevini Services Pvt Ltd."], "stack": ["Next.js 16", "React 19", "Tailwind"], "sector": "Construction, Interiors & Property", "credit": null, "note": "The public site currently shows a maintenance page. The project scope remains available here.", "search": "sanjeevini builders websites under maintenance real-estate and builders site for sanjeevini services pvt ltd. construction, interiors & property next.js 16 react 19 tailwind"}, {"id": "vinayaka-premium-aluminium-interiors", "name": "Vinayaka Premium Aluminium Interiors", "category": "Websites", "status": "Delivered", "summary": "Marketing site for an aluminium interiors fabricator.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Marketing site for an aluminium interiors fabricator."], "stack": ["HTML", "CSS", "JS"], "sector": "Construction, Interiors & Property", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "vinayaka premium aluminium interiors websites delivered marketing site for an aluminium interiors fabricator. construction, interiors & property html css js"}, {"id": "blissfull-bites", "name": "Blissfull Bites", "category": "Websites", "status": "Public demo", "summary": "Homemade bakery site with an animated, responsive storefront.", "url": "https://blissfull-bites-lemon.vercel.app", "urlLabel": "Open public demo", "repo": null, "problem": null, "details": ["Homemade bakery site with an animated, responsive storefront."], "stack": ["Next.js 16", "React 19", "Tailwind"], "sector": "Retail, Food & Local Services", "credit": null, "note": null, "search": "blissfull bites websites public demo homemade bakery site with an animated, responsive storefront. retail, food & local services next.js 16 react 19 tailwind"}, {"id": "kodak-smile-photo-express", "name": "Kodak Smile Photo Express", "category": "Websites", "status": "Delivered", "summary": "Photo studio and print-service marketing site.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Photo studio and print-service marketing site."], "stack": ["HTML", "CSS", "JS"], "sector": "Retail, Food & Local Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "kodak smile photo express websites delivered photo studio and print-service marketing site. retail, food & local services html css js"}, {"id": "ohh-wow-spa", "name": "Ohh Wow Spa", "category": "Websites", "status": "Delivered", "summary": "Spa and wellness marketing site.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Spa and wellness marketing site."], "stack": ["HTML", "CSS", "JS"], "sector": "Retail, Food & Local Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "ohh wow spa websites delivered spa and wellness marketing site. retail, food & local services html css js"}, {"id": "vijay-lakshmi-studio", "name": "Vijay Lakshmi Studio", "category": "Websites", "status": "Delivered", "summary": "Studio business site.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Studio business site."], "stack": ["TypeScript", "Static"], "sector": "Retail, Food & Local Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "vijay lakshmi studio websites delivered studio business site. retail, food & local services typescript static"}, {"id": "tamotion", "name": "Tamotion", "category": "Websites", "status": "Public demo", "summary": "Marketing site for a digital solutions studio.", "url": "https://tamotion.vercel.app", "urlLabel": "Open public demo", "repo": null, "problem": null, "details": ["Marketing site for a digital solutions studio."], "stack": ["Next.js 15", "React 19", "Tailwind"], "sector": "Professional & B2B Services", "credit": null, "note": null, "search": "tamotion websites public demo marketing site for a digital solutions studio. professional & b2b services next.js 15 react 19 tailwind"}, {"id": "krsna-legal", "name": "KRSNA Legal", "category": "Websites", "status": "Delivered", "summary": "Site for a Bengaluru legal practice.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["Site for a Bengaluru legal practice."], "stack": ["HTML", "CSS", "JS"], "sector": "Professional & B2B Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "krsna legal websites delivered site for a bengaluru legal practice. professional & b2b services html css js"}, {"id": "core-it-solutions", "name": "Core IT Solutions", "category": "Websites", "status": "Delivered", "summary": "IT equipment rentals and support services in Bangalore.", "url": null, "urlLabel": null, "repo": null, "problem": null, "details": ["IT equipment rentals and support services in Bangalore."], "stack": ["Next.js 16", "React 19", "Tailwind"], "sector": "Professional & B2B Services", "credit": null, "note": "This entry records delivered work. A public project URL is pending.", "search": "core it solutions websites delivered it equipment rentals and support services in bangalore. professional & b2b services next.js 16 react 19 tailwind"}, {"id": "kairoscv", "name": "KairosCV", "category": "Software", "status": "Independent project", "summary": "An AI-assisted résumé editor and PDF generator.", "url": null, "urlLabel": null, "repo": "https://github.com/8harath/KairosCV", "problem": null, "details": ["Uses AI to suggest résumé edits.", "Exports a one-page PDF."], "stack": ["Next.js", "TypeScript"], "sector": "", "credit": "Independent project from Bharath K’s personal GitHub portfolio.", "note": null, "search": "kairoscv software independent project an ai-assisted résumé editor and pdf generator.  next.js typescript"}, {"id": "genxreality", "name": "GenXReality", "category": "Websites", "status": "Concept site", "summary": "A concept website for an immersive education experience.", "url": null, "urlLabel": null, "repo": "https://github.com/8harath/GenXReality", "problem": null, "details": ["Presents an immersive-learning concept in a standalone marketing page."], "stack": [], "sector": "Education", "credit": "Personal portfolio project by Bharath K. Listed as a concept.", "note": null, "search": "genxreality websites concept site a concept website for an immersive education experience. education"}, {"id": "hysteresis", "name": "HYSTERESIS", "category": "Research", "status": "Associated research", "summary": "An experiment on how language-model answers change under conversational pressure.", "url": null, "urlLabel": null, "repo": "https://github.com/OeranHQ/HYSTEREIS", "problem": null, "details": ["Compares answer accuracy across rising and falling pressure.", "Records model requests to support reproducible experiments."], "stack": ["Evaluation", "Language models"], "sector": "", "credit": "OeranHQ and the contributors credited in the research repository.", "note": null, "search": "hysteresis research associated research an experiment on how language-model answers change under conversational pressure.  evaluation language models"}, {"id": "nivakyo", "name": "Nivakyo", "category": "Research", "status": "Associated research", "summary": "An evaluation of how AI agents communicate uncertainty after ambiguous tool results.", "url": null, "urlLabel": null, "repo": "https://github.com/OeranHQ/nivakyo", "problem": null, "details": ["Uses synthetic work orders to test what agents can infer from ambiguous results.", "Compares what happened with what the agent can substantiate."], "stack": ["Python", "Agent evaluation"], "sector": "", "credit": "OeranHQ and the contributors credited in the research repository.", "note": null, "search": "nivakyo research associated research an evaluation of how ai agents communicate uncertainty after ambiguous tool results.  python agent evaluation"}, {"id": "hallmark", "name": "Hallmark", "category": "References", "status": "Third-party resource", "summary": "An open design tool for AI coding assistants.", "url": "https://www.usehallmark.com/", "urlLabel": "Visit original", "repo": null, "problem": null, "details": ["Provides design themes and browser-based interface review tools."], "stack": [], "sector": "", "credit": "Created by Together AI. Included as a design reference.", "note": null, "search": "hallmark references third-party resource an open design tool for ai coding assistants. "}]</script>
 <script>
-const PROJECTS = [
-  /* ---------- WEBSITES ---------- */
-  {
-    name: "AMICI Manufacturing LLP",
-    cat: "Websites",
-    status: "In build",
-    tagline: "A B2B website for a Hyderabad manufacturer of painting and wall-finishing tools.",
-    stack: ["Next.js", "Static export", "Product catalog", "Quote flow", "Local SEO"],
-    link: null, repo: null,
-    problem: "AMICI sold through IndiaMART and a paper brochure. Trade buyers (hardware stores, paint shops, stockists) had no way to check the range, pack quantities or availability without calling.",
-    did: [
-      "Ran a full discovery pass and wrote a designer + developer brief before any code: business facts, audience, verified SKUs, and an explicit list of items the client had to confirm.",
-      "Structured the site around how trade buyers actually decide (product specs, pack sizes, materials) instead of decorative brand storytelling.",
-      "Built as a statically exported Next.js site so it loads fast on weak mobile connections and stays cheap to host.",
-      "Enquiry routed to a quote request rather than a generic contact form."
-    ]
-  },
-  {
-    name: "Ravi Tej Constructions",
-    cat: "Websites",
-    status: "Live",
-    tagline: "Company website for a construction firm: projects, credibility, and a direct enquiry line.",
-    stack: ["Next.js 14", "TypeScript", "Tailwind", "shadcn/ui", "EmailJS"],
-    link: "https://www.ravitejconstructions.com/", repo: null,
-    problem: "A construction firm winning work by word of mouth, with nothing online to point a prospective client at when they asked what have you built.",
-    did: [
-      "Built a project-led site: completed work first, credentials second, sales copy last.",
-      "Enquiry form wired to email delivery so leads land in the inbox without any backend to maintain.",
-      "Followed up the build with a written SEO and improvement report rather than handing over and walking away.",
-      "The same client later got a full internal CRM. See RTN CRM below."
-    ]
-  },
-  {
-    name: "kunthive.in",
-    cat: "Websites",
-    status: "Live",
-    tagline: "Our own studio site: hand-written, no framework, no build step.",
-    stack: ["HTML", "CSS", "JavaScript", "Schema.org", "Cloudflare Pages"],
-    link: "https://kunthive.in/", repo: null,
-    problem: "Most studio sites are heavy React builds that take three seconds to show a sentence. We wanted ours to be the proof of the argument we make to clients.",
-    did: [
-      "Static HTML and CSS, no framework, no bundler. The page is what the browser gets.",
-      "Full structured data (Organization, ProfessionalService, offers) so search engines and AI crawlers read the business correctly.",
-      "Dark and light themes with the choice remembered, and a grid-based visual system used across every page.",
-      "llms.txt and ai.txt published so language models can cite the studio accurately."
-    ]
-  },
-  {
-    name: "Kunthive Labs",
-    cat: "Websites",
-    status: "Live",
-    tagline: "The site for the labs arm: marketing and project showcase, built to be read by AI crawlers.",
-    stack: ["React 19", "Vite", "Tailwind v4", "TypeScript", "Vercel"],
-    link: "https://labs.kunthive.in", repo: "https://github.com/kunthive-Labs/Webpage",
-    problem: "The labs work needed a home of its own. The studio site sells services; the lab projects are a different audience of developers, founders and researchers who want to see the actual products.",
-    did: [
-      "React 19 with Vite and Tailwind v4, deployed on Vercel.",
-      "Explicitly optimised for AI crawlers as well as search engines, so the projects get described accurately when a model is asked about them.",
-      "Doubles as a marketing site and a project showcase for the open-source work."
-    ]
-  },
-
-  /* ---------- INTERNAL PLATFORMS ---------- */
-  {
-    name: "Kunthive OS",
-    cat: "Platforms",
-    status: "Beta",
-    tagline: "The CRM and business operating system the studio runs on. It replaced Notion.",
-    stack: ["Next.js 15", "React 19", "TypeScript", "Supabase", "Cloudflare Workers", "Tailwind"],
-    link: null, repo: null,
-    problem: "A web studio\u2019s real data is a chain: scraped lead \u2192 client \u2192 project \u2192 domain \u2192 hosting \u2192 deployment \u2192 renewal. Kept in Notion, that chain breaks. Renewals get missed, money owed goes untracked, nobody knows which domain expires next.",
-    did: [
-      "One source of truth across the whole chain, with an 18-table Postgres schema, row-level security, triggers and money views.",
-      "Dashboard with live KPIs, alerts, hot leads and activity; a Kanban pipeline; client profiles that pull money, projects, domains and timeline into one screen.",
-      "Money module tracking collected, outstanding and overdue against invoices and payments.",
-      "Domain and hosting tracking with expiry and SSL monitoring, the thing most studios lose clients over.",
-      "Invite-only auth, deployed on Cloudflare Workers."
-    ]
-  },
-  {
-    name: "RTN CRM",
-    cat: "Platforms",
-    status: "Beta",
-    tagline: "A construction-firm CRM built as an installable mobile app: attendance, payroll, sites and stock.",
-    stack: ["Next.js 14", "Tailwind v4", "shadcn/ui", "Supabase", "Recharts", "PWA"],
-    link: null, repo: null,
-    problem: "Construction runs on site, not at a desk. Attendance was on paper, payroll was calculated by hand from that paper, and material stock lived in someone\u2019s memory.",
-    did: [
-      "Workers check in from their own phones with geo-location and a selfie, geofenced to the site. Supervisors can also mark a roster manually.",
-      "Payroll computes itself from the attendance records, removing the manual step where errors and disputes came from.",
-      "Role-aware app: admin, site supervisor and worker each see a different navigation and permission set.",
-      "Material inventory with stock movements, task board, expenses, invoices and a document and site-photo store.",
-      "Shipped as a PWA: it installs to the home screen, works offline as an app shell, built for one hand on a construction site."
-    ]
-  },
-  {
-    name: "Argora",
-    cat: "Platforms",
-    status: "Beta",
-    tagline: "Finds local businesses with no real website, ranks them, and writes the pitch.",
-    stack: ["Python", "FastAPI", "Playwright", "Supabase", "Open source"],
-    link: null, repo: "https://github.com/kunthive-Labs/Argora",
-    problem: "Client acquisition for a web studio is a search problem: find businesses that need a website, prove the need, and reach them before someone else does. Paid lead APIs are expensive and generic.",
-    did: [
-      "Scrapes Google Maps for a trade in an area (no Apify credits, no Places API) and splits results into businesses with a real website and those without.",
-      "Ranks every lead on five dimensions by how likely the pitch is to convert, and matches each one against competitors in the same category who do have a site. That comparison is the pitch.",
-      "Exports to CSV and Supabase SQL, pushing ranked leads into Kunthive OS with guaranteed de-duplication.",
-      "Generates a ready-to-send pitch per lead across WhatsApp, call, email or walk-in, and logs every touch and follow-up.",
-      "Documented its own limits first: a BARRIERS file on what gets you throttled or banned, and what should never be built."
-    ]
-  },
-  {
-    name: "Vartana",
-    cat: "Platforms",
-    status: "Beta",
-    tagline: "A content strategy engine that compiles a 120-day multi-platform calendar from structured data.",
-    stack: ["Python", "JSON pipeline", "Vanilla JS", "Cloudflare Pages"],
-    link: null, repo: null,
-    problem: "Posting consistently across Instagram, LinkedIn and X means writing hundreds of assets. Doing that in a document turns into chaos by week three.",
-    did: [
-      "Content lives as structured JSON batches, not prose: captions, alt text, image prompts and hooks per platform.",
-      "A Python pipeline compiles those batches into Markdown and HTML calendars covering 120 days across two volumes.",
-      "Override files let a single day be rewritten without touching or rebuilding everything else.",
-      "A neo-brutalist dashboard to browse brand context, growth playbook and calendars, with copy-to-clipboard on every prompt and caption."
-    ]
-  },
-
-  /* ---------- LABS ---------- */
-  {
-    name: "Arthaive",
-    cat: "Labs",
-    status: "Beta",
-    tagline: "India\u2019s open startup funding database: 14,700+ verified deals, every one linked to its source.",
-    stack: ["Next.js 16", "TypeScript", "Supabase", "Tailwind", "Public API", "AGPL-3.0"],
-    link: null, repo: "https://github.com/kunthive-Labs/Arthaive",
-    problem: "Startup funding data for India sits behind Tracxn and Crunchbase paywalls. Founders, students and journalists who need it most cannot get to it.",
-    did: [
-      "14,700+ funding records spanning 2005 to 2026, each one verified and linked back to the original source.",
-      "Explore and filter by sector, stage, city, amount and date; analytics dashboard with trends, sector breakdowns, stage funnels, investor leaderboards and an India choropleth.",
-      "Investor profiles with deal history and co-investor networks, plus per-sector deep dives and generated weekly and monthly reports.",
-      "Natural-language search that falls back to deterministic filtering when no AI key is configured. The site never depends on a model being available.",
-      "A public versioned REST API with keys and rate limits, and an admin pipeline for review, sourcing and bulk import.",
-      "Open source: code under AGPL-3.0, data under CC BY-SA 4.0."
-    ]
-  },
-  {
-    name: "Nomaya",
-    cat: "Labs",
-    status: "Beta",
-    tagline: "A production-grade evaluation harness for AI agents: policy compliance, regulatory validation, tool correctness and safety.",
-    stack: ["Python 3.12", "LiteLLM", "Next.js dashboard", "Rules engine", "Open source"],
-    link: null, repo: "https://github.com/kunthive-Labs/Nomaya",
-    problem: "Generic LLM evaluations measure whether a model sounds good. The failures that matter in regulated work are specific: leaking nonpublic personal information, skipping a required Truth-in-Lending disclosure, a UDAAP-deceptive line about fees, acting on a transfer without authorisation.",
-    did: [
-      "Runs an AI agent through regulation-mapped scenarios in a sandbox and checks its behaviour against named obligations: GLBA, UDAAP, Reg Z, Reg E, FCRA, ECOA, SR 11-7, NYDFS 500, EU AI Act, DORA.",
-      "Provider-agnostic: the agent under test and the LLM judge can be OpenAI, Anthropic, Google, Mistral, Cohere, Groq or a local model through Ollama.",
-      "Combines a deterministic rules engine and PII detector with an LLM judge, so findings do not rest on a model\u2019s opinion alone.",
-      "Runs fully offline in deterministic mock mode with no API keys, which makes it usable in CI.",
-      "Outputs HTML and JSON reports plus a dashboard."
-    ]
-  },
-  {
-    name: "Saravapos",
-    cat: "Labs",
-    status: "Released",
-    tagline: "An open protocol for translating an idea between two people\u2019s mental models.",
-    stack: ["TypeScript", "JSON Schema", "npm CLI + SDK", "Multi-provider LLM", "MIT"],
-    link: null, repo: "https://github.com/kunthive-Labs/Saravapos",
-    problem: "Every explanation rides on shared metaphors. A chess coach says sacrifice a pawn for positional advantage and another chess player nods, while a Formula 1 fan hears nothing. The facts are fine; the mental model behind them is missing.",
-    did: [
-      "A person\u2019s worldview (expertise, preferred analogies, cognitive style, cultural references) is written as a small YAML profile.",
-      "Given a from and a to profile, it rewrites content so the metaphors land while the facts stay intact.",
-      "Protocol-first: a JSON Schema defines what a profile is, so anyone can implement against it independently.",
-      "Local-first: profiles are plain files you own, no accounts, no servers, no telemetry.",
-      "Published as a CLI and an SDK on npm, working with Anthropic, OpenAI or a local Ollama model. MIT licensed."
-    ]
-  },
-  {
-    name: "Fontscape",
-    cat: "Labs",
-    status: "Beta",
-    tagline: "Find a typeface by mood and feel rather than by technical metadata.",
-    stack: ["React", "Fastify", "PostgreSQL + pgvector", "CLIP embeddings", "Docker", "MIT"],
-    link: null, repo: "https://github.com/kunthive-Labs/Akshari",
-    problem: "Font libraries let you filter by weight, width and classification. Nobody chooses a typeface that way. They choose it because it feels editorial, or industrial, or warm.",
-    did: [
-      "Semantic discovery over Google Fonts using image, semantic and geometric embeddings stored in Postgres with pgvector.",
-      "A repeatable Python pipeline handles ingestion, deterministic OpenType metrics, specimen rendering, fixed-vocabulary tagging with Claude, and CLIP embeddings.",
-      "Discovery interface with a live preview sandbox, facet filters, a compare tray, export actions and a proper mobile layout.",
-      "Ships as Docker Compose with security headers, request-size limits, per-IP throttling, structured logs and health endpoints, built to actually be self-hosted, not just demoed."
-    ]
-  },
-  {
-    name: "Marga",
-    cat: "Labs",
-    status: "Released",
-    tagline: "One terminal app for several chat networks: Discord and Matrix in a single TUI.",
-    stack: ["Go", "Bubble Tea", "mautrix", "Olm/Megolm E2EE", "Homebrew", "Apache-2.0"],
-    link: null, repo: "https://github.com/kunthive-Labs/Margana",
-    problem: "Chat lives in separate heavy desktop clients. A terminal-native client exists for some networks, but not one that speaks several at once without breaking a platform\u2019s rules.",
-    did: [
-      "A pluggable network adapter model: the interface consumes one unified event stream and never sees protocol-specific wire formats.",
-      "Matrix connects directly to the homeserver via mautrix-go, with end-to-end encrypted rooms transparently decrypted and encrypted, keys stored locally and spaces surfaced as servers.",
-      "Discord goes through a server-side bot and webhook relay, because driving a user account against Discord\u2019s gateway violates their terms. The design keeps the user\u2019s account compliant.",
-      "Built in Go with Bubble Tea; access tokens live in the OS keyring, not a config file.",
-      "Installable via Homebrew with a zero-setup demo mode."
-    ]
-  },
-
-  /* ---------- RESEARCH ---------- */
-  {
-    name: "Yantra",
-    cat: "Research",
-    status: "Prototype",
-    tagline: "A local-first AI orchestration layer that uses the cheapest component it can trust.",
-    stack: ["Python", "Ollama", "Deterministic executors", "Undo journal"],
-    link: null, repo: null,
-    problem: "Most AI tooling sends everything to a frontier model, which is expensive, slow, and hands your data to a third party for tasks that plain code could do perfectly.",
-    did: [
-      "Takes a request in plain language, turns it into a structured previewable plan, and executes it with the cheapest component that can be trusted: deterministic code first, a small local model second, a frontier model only when genuinely needed.",
-      "Every result is verified before it counts as done, with a dry-run preview, an undo journal and a JSONL decision log.",
-      "Sandboxed in code, not by convention. Every executor resolves and validates paths against the project root and refuses anything that escapes it.",
-      "Two front-ends over one engine: a developer terminal mode showing plans, diffs and output, and a planned non-technical mode where every action is preview, confirm, undo.",
-      "Continues the earlier Yukti prototype, which established the seven-phase plan and the core engine."
-    ]
-  },
-  {
-    name: "Tilak English School",
-    cat: "Websites",
-    status: "Live",
-    tagline: "Official site for a Jayanagar school established in 1978.",
-    stack: ["Next.js 16", "React 19", "Tailwind v4", "PWA"],
-    link: "https://www.tilakschools.com/", repo: null,
-    problem: "A school with almost fifty years of history and no way for a parent researching admissions to find out anything about it.",
-    did: [
-      "Built the site around the admissions decision: what a parent needs to know, in the order they ask it.",
-      "Next.js 16 with React 19 and Tailwind v4, PWA-ready so it behaves well on the phones parents actually use.",
-      "Running on the school\u2019s own domain."
-    ]
-  },
-  {
-    name: "Navaboks",
-    cat: "Products",
-    status: "Live",
-    tagline: "A mobile-first T-shirt showcase and ordering app with UPI and cash-on-delivery.",
-    stack: ["React", "Express", "Drizzle", "PostgreSQL", "UPI + COD"],
-    link: "https://navaboks.vercel.app", repo: null,
-    problem: "Selling apparel in India through a generic storefront means paying for a payment stack that ignores how people actually pay: UPI, or cash when the parcel arrives.",
-    did: [
-      "Mobile-first ordering flow built for the phone, not scaled down from a desktop layout.",
-      "UPI and cash-on-delivery checkout rather than a card-first gateway.",
-      "React front end with an Express API and Drizzle over Postgres."
-    ]
-  },
-  {
-    name: "Varsha Ventures",
-    cat: "Products",
-    status: "Delivered",
-    tagline: "A dual-service finance and real-estate platform with an admin lead and property dashboard.",
-    stack: ["Next.js", "React 19", "Firebase", "Firestore"],
-    link: null, repo: null,
-    problem: "One business running two very different lines (finance and real estate) with enquiries arriving by phone and nothing tracking which lead came from where.",
-    did: [
-      "Public forms for both service lines feeding one internal pipeline.",
-      "Admin dashboard for managing leads and property listings without touching code.",
-      "Firebase and Firestore so the client owns the data and the running cost stays near zero at their volume."
-    ]
-  },
-  {
-    name: "Milk Road Pro Archive",
-    cat: "Products",
-    status: "Beta",
-    tagline: "A free, searchable archive of 126+ crypto research reports.",
-    stack: ["Next.js 16", "TypeScript", "Markdown", "Static generation"],
-    link: null, repo: null,
-    problem: "Paid research reports are published, read once and buried. There was no way to search across them or find what an analyst had said about a token eighteen months earlier.",
-    did: [
-      "126+ reports converted to Markdown and statically generated, so the whole archive is searchable and loads instantly.",
-      "Rebuilt on Next.js 16 and TypeScript after a first pass on Next.js 14.",
-      "No database. The content is the source of truth and the site is a build artifact."
-    ]
-  }
-];
-
-const CLIENT_SITES = [
-  { sector: "DRIVING SCHOOLS & RTO SERVICES",
-    items: [
-      { name: "SLR Driving School", note: "SEO-first site with courses, gallery, FAQ and contact.", stack: "Next.js 16 · React 19 · Tailwind", url: "https://slr-cyan.vercel.app" },
-      { name: "Sri Basaveshwara Driving School", note: "Dommasandra school with FC fee schedule and a Kannada variant.", stack: "Next.js 14 · CSS Modules", url: null },
-      { name: "Shariff Driving School", note: "RTO-services consultancy; pre-rendered service pages from a Node generator.", stack: "Static · Node generator · Vercel", url: null },
-      { name: "Shree Siddhi Vinayaka Driving School", note: "Lightweight marketing site for a Jayanagar car driving school.", stack: "HTML · CSS · Vanilla JS", url: null },
-      { name: "Sridhara Motor Driving School", note: "One-page site for Austin Town, with gallery, map embed and click-to-call.", stack: "HTML · CSS · Vanilla JS", url: null },
-      { name: "Pranav Motor Driving School", note: "One-page Jayanagar site with gallery lightbox and click-to-call.", stack: "HTML · CSS · Vanilla JS", url: null }
-    ]},
-  { sector: "EDUCATION",
-    items: [
-      { name: "J.M Public English High School", note: "Official school site with an EmailJS contact form.", stack: "Next.js 16 · React 19 · Tailwind", url: "https://jms-gilt.vercel.app" }
-    ]},
-  { sector: "CONSTRUCTION, INTERIORS & PROPERTY",
-    items: [
-      { name: "Sanjeevini Builders", note: "Real-estate and builders site for Sanjeevini Services Pvt Ltd.", stack: "Next.js 16 · React 19 · Tailwind", url: "https://sanjeevini-builders.vercel.app" },
-      { name: "Vinayaka Premium Aluminium Interiors", note: "Marketing site for an aluminium interiors fabricator.", stack: "HTML · CSS · JS", url: null }
-    ]},
-  { sector: "RETAIL, FOOD & LOCAL SERVICES",
-    items: [
-      { name: "Blissfull Bites", note: "Homemade bakery site with an animated, responsive storefront.", stack: "Next.js 16 · React 19 · Tailwind", url: "https://blissfull-bites-lemon.vercel.app" },
-      { name: "Kodak Smile Photo Express", note: "Photo studio and print-service marketing site.", stack: "HTML · CSS · JS", url: null },
-      { name: "Ohh Wow Spa", note: "Spa and wellness marketing site.", stack: "HTML · CSS · JS", url: null },
-      { name: "Vijay Lakshmi Studio", note: "Studio business site.", stack: "TypeScript · Static", url: null }
-    ]},
-  { sector: "PROFESSIONAL & B2B SERVICES",
-    items: [
-      { name: "Tamotion", note: "Marketing site for a digital solutions studio.", stack: "Next.js 15 · React 19 · Tailwind", url: "https://tamotion.vercel.app" },
-      { name: "KRSNA Legal", note: "Site for a Bengaluru legal practice.", stack: "HTML · CSS · JS", url: null },
-      { name: "Core IT Solutions", note: "IT equipment rentals and support services in Bangalore.", stack: "Next.js 16 · React 19 · Tailwind", url: null }
-    ]}
-];
-
-
-/* ---------- report structure ----------------------------------------------
-   The acts run from work a client paid for to work nobody has asked for yet.
-   That gradient is the only reason these are numbered; drop the ordering and
-   the numbers should go with it.
-   ------------------------------------------------------------------------- */
-const ACTS = [
-  {
-    cat: "Websites", slug: "act-websites", num: "01", label: "Websites",
-    h: "The front door, and it has to open on a cheap phone.",
-    p: "Sites built for clients and for ourselves. Each one starts with a written brief rather than a template, and ends with something the owner can run without calling us."
-  },
-  {
-    cat: "Platforms", slug: "act-platforms", num: "02", label: "Internal platforms",
-    h: "A website is the front door. This is the building.",
-    p: "Software that runs the studio and our clients' operations: leads, attendance, payroll, domains, renewals. We use these every day, which is the only test that means anything.",
-    quote: {
-      text: "Half the things on this page started as a problem we hit ourselves, got annoyed by, and fixed properly instead of working around.",
-      cite: "On why a four-person studio writes its own software"
-    }
-  },
-  {
-    cat: "Products", slug: "act-products", num: "03", label: "Products",
-    h: "Things people log into, not things they look at.",
-    p: "Full applications rather than marketing sites: ordering flows, admin dashboards, searchable archives. Built around how people in India actually pay and actually browse."
-  },
-  {
-    cat: "Labs", slug: "act-labs", num: "04", label: "Kunthive Labs",
-    h: "We stopped guessing what AI can do and built it instead.",
-    p: "Our own products and experiments. Most are open source, which means everything claimed on this page can be checked against the code rather than taken on trust.",
-    quote: {
-      text: "Read the code and judge for yourself.",
-      cite: "Kunthive Labs · AGPL, MIT, Apache-2.0"
-    }
-  },
-  {
-    cat: "Research", slug: "act-research", num: "05", label: "Early research",
-    h: "Listed honestly, because it isn't finished.",
-    p: "Prototypes and work in progress. Nobody has paid for any of it and some of it will not survive contact with a real user. It is here because leaving it out would make the rest of the page less true."
-  }
-];
-
-const SECTOR_TITLES = {
-  "DRIVING SCHOOLS & RTO SERVICES":     "Driving schools and RTO services",
-  "EDUCATION":                          "Education",
-  "CONSTRUCTION, INTERIORS & PROPERTY": "Construction, interiors and property",
-  "RETAIL, FOOD & LOCAL SERVICES":      "Retail, food and local services",
-  "PROFESSIONAL & B2B SERVICES":        "Professional and B2B services"
+const projects = JSON.parse(document.querySelector('#project-data').textContent);
+const projectById = new Map(projects.map(project => [project.id, project]));
+const filterList = document.querySelector('#filters');
+const search = document.querySelector('#search');
+const publicOnly = document.querySelector('#public-only');
+const count = document.querySelector('#count');
+const empty = document.querySelector('#empty');
+const dialog = document.querySelector('#detail');
+const entries = [...document.querySelectorAll('[data-entry]')];
+const filters = ['All','Websites','Software','Labs','Research','References'];
+const demos = {
+  'rtn-crm': [
+    ['Attendance','Site attendance','Sample site · Crew member checked in · Supervisor review pending'],
+    ['Payroll','Weekly payroll','Sample pay period · Attendance records ready for review'],
+    ['Materials','Stock movement','Sample site · One material delivery logged against inventory']
+  ],
+  'tilak-billing': [
+    ['Collections','Fee collection','Sample student · Term fee recorded · Payment posted'],
+    ['Receipts','Receipt preview','Sample receipt · Two A4 copies for the family and school office'],
+    ['Reports','Collection reports','Sample term · Review collections and export to Excel']
+  ],
+  'kunthive-os': [
+    ['Pipeline','Lead pipeline','Sample enquiry · Discovery call complete · Proposal in progress'],
+    ['Projects','Project overview','Sample website · Hosting and deployment records linked'],
+    ['Renewals','Domain renewals','Sample domain · Renewal due next month · Reminder scheduled']
+  ]
 };
+let active = 'All';
+let opener = null;
 
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const SITE_ITEMS = CLIENT_SITES.flatMap(g => g.items);
-const LIVE_SITES = SITE_ITEMS.filter(i => i.url).length;
-
-/* ---------- cover figures ---------- */
-document.getElementById("stats").innerHTML = [
-  [PROJECTS.length + SITE_ITEMS.length,                                        "Things built"],
-  [PROJECTS.filter(p => p.cat === "Websites").length + SITE_ITEMS.length,      "Websites shipped"],
-  [PROJECTS.filter(p => p.repo).length,                                        "Open source"],
-  [PROJECTS.filter(p => p.link).length + LIVE_SITES,                           "Live and verified"]
-].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${esc(l)}</span></div>`).join("");
-
-/* ---------- one project, laid out as a report entry ---------- */
-function dossier(p, n) {
-  const live = !!p.link;
-  /* p.shot is optional: add `shot: "img/name.webp"` to a project and a real
-     screenshot renders here. Nothing is drawn while it is absent. */
-  const shot = p.shot
-    ? `<img class="doc-shot" src="${esc(p.shot)}" alt="Screenshot of ${esc(p.name)}" loading="lazy" decoding="async" />`
-    : "";
-  const links = (p.link || p.repo) ? `
-      <div class="dl">
-        <span class="dt mono">Go and look</span>
-        <div class="dd"><div class="acts-links">
-          ${p.link ? `<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Visit the site &rarr;</a>` : ""}
-          ${p.repo ? `<a class="btn-ghost" href="${esc(p.repo)}" target="_blank" rel="noopener">Read the code &rarr;</a>` : ""}
-        </div></div>
-      </div>` : "";
-
-  return `
-    <article class="doc rv">
-      <div class="doc-top">
-        <span class="doc-n mono">${String(n).padStart(2, "0")}</span>
-        <span class="doc-pills">
-          <span class="pill${live ? " is-live" : ""}">${esc(p.status)}</span>
-          ${p.repo ? `<span class="pill is-oss">Open source</span>` : ""}
-        </span>
-      </div>
-      <h3 class="doc-h">${esc(p.name)}</h3>
-      <p class="doc-tag">${esc(p.tagline)}</p>
-      ${shot}
-      <div class="doc-body">
-        <div class="dl">
-          <span class="dt mono">What was wrong</span>
-          <div class="dd"><p>${esc(p.problem)}</p></div>
-        </div>
-        <div class="dl">
-          <span class="dt mono">What we built</span>
-          <div class="dd"><ul>${p.did.map(d => `<li>${esc(d)}</li>`).join("")}</ul></div>
-        </div>
-        <div class="dl">
-          <span class="dt mono">Stack</span>
-          <div class="dd"><div class="chips">${p.stack.map(s => `<i>${esc(s)}</i>`).join("")}</div></div>
-        </div>
-        ${links}
-      </div>
-    </article>`;
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if (className) node.className = className;
+  return node;
 }
 
-/* ---------- acts ---------- */
-document.getElementById("acts").innerHTML = ACTS.map(a => {
-  const list = PROJECTS.filter(p => p.cat === a.cat);
-  const live = list.filter(p => p.link).length;
-  const meta = `${list.length} ${list.length === 1 ? "entry" : "entries"}`
-    + (live ? ` · ${live} live today` : "");
-  const quote = a.quote ? `
-    <section class="quote rv" aria-label="Pull quote">
-      <div class="wrap">
-        <p>${esc(a.quote.text)}</p>
-        <cite>${esc(a.quote.cite)}</cite>
-      </div>
-    </section>` : "";
+function external(label, url, name, className = 'action') {
+  const link = element('a', label, className);
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.setAttribute('aria-label', label + ' for ' + name + ' (opens a new tab)');
+  return link;
+}
 
-  return `
-    <section class="act" id="${a.slug}" aria-labelledby="${a.slug}-h">
-      <div class="wrap">
-        <div class="act-head rv">
-          <span class="act-num" aria-hidden="true">${a.num}</span>
-          <div class="act-label mono"><b>Act ${a.num}</b> <span>${esc(a.label)} &mdash; ${meta}</span></div>
-          <h2 class="act-h" id="${a.slug}-h">${esc(a.h)}</h2>
-          <p class="act-p">${esc(a.p)}</p>
-        </div>
-        <div class="docs">${list.map((p, i) => dossier(p, i + 1)).join("")}</div>
-      </div>
-    </section>${quote}`;
-}).join("");
+function drawActions(parent, project) {
+  if (project.url) parent.append(external(project.urlLabel, project.url, project.name, 'action visit'));
+  else if (project.repo) parent.append(external('View source', project.repo, project.name));
+  const button = element('button', 'Project details', 'action');
+  button.type = 'button';
+  button.dataset.project = project.id;
+  button.setAttribute('aria-label', 'Project details for ' + project.name);
+  parent.append(button);
+}
 
-/* ---------- appendix ---------- */
-document.getElementById("appendix-meta").textContent =
-  `${SITE_ITEMS.length} sites · ${LIVE_SITES} verified live`;
-
-document.getElementById("siteIndex").innerHTML = CLIENT_SITES.map(g => `
-  <h3 class="sector mono">${esc(SECTOR_TITLES[g.sector] || g.sector)}</h3>
-  <div class="sitegrid rv">${g.items.map(it => `
-    <article class="site${it.url ? " is-live" : ""}">
-      <h4>${esc(it.name)}</h4>
-      <p>${esc(it.note)}</p>
-      <div class="site-stack">${esc(String(it.stack).split(/\s*·\s*/).join(" / "))}</div>
-      <div class="site-foot">
-        <span class="site-state">${it.url ? "Live" : "Delivered"}</span>
-        ${it.url ? `<a class="site-visit" href="${esc(it.url)}" target="_blank" rel="noopener">Visit &rarr;</a>` : ""}
-      </div>
-    </article>`).join("")}</div>`).join("");
-
-/* ---------- rail: mark the act you are reading ---------- */
-(function () {
-  const links = Array.from(document.querySelectorAll("#rail a"));
-  const track = document.querySelector(".rail-in");
-  const pairs = links
-    .map(a => ({ a, t: document.querySelector(a.getAttribute("href")) }))
-    .filter(x => x.t);
-  if (!pairs.length) return;
-
-  const cs = getComputedStyle(document.documentElement);
-  const edge = () =>
-    parseInt(cs.getPropertyValue("--bar"), 10) + parseInt(cs.getPropertyValue("--rail"), 10) + 12;
-
-  let last = -1, queued = false;
-
-  function spy() {
-    queued = false;
-    const y = edge();
-    let active = -1;
-    pairs.forEach((p, i) => { if (p.t.getBoundingClientRect().top <= y) active = i; });
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-      active = pairs.length - 1;
-    }
-    if (active === last) return;
-    last = active;
-
-    pairs.forEach((p, i) => {
-      const on = i === active;
-      p.a.classList.toggle("on", on);
-      if (on) p.a.setAttribute("aria-current", "true");
-      else p.a.removeAttribute("aria-current");
-    });
-
-    /* keep the marked act inside the horizontally scrolling rail */
-    const cur = pairs[active] && pairs[active].a;
-    if (cur && track && track.scrollWidth > track.clientWidth + 1) {
-      const l = cur.offsetLeft, r = l + cur.offsetWidth;
-      if (l < track.scrollLeft + 8 || r > track.scrollLeft + track.clientWidth - 8) {
-        track.scrollTo({ left: Math.max(0, l - 24), behavior: "smooth" });
-      }
-    }
+function updateResults() {
+  const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  let visible = 0;
+  for (const entry of entries) {
+    const project = projectById.get(entry.dataset.entry);
+    const matchesFilter = active === 'All' || project.category === active;
+    const matchesSearch = terms.every(term => project.search.includes(term));
+    const matchesAvailability = !publicOnly.checked || Boolean(project.url);
+    entry.hidden = !(matchesFilter && matchesSearch && matchesAvailability);
+    if (!entry.hidden) visible++;
   }
+  count.textContent = visible + (visible === 1 ? ' project' : ' projects');
+  empty.hidden = visible !== 0;
+}
 
-  addEventListener("scroll", () => {
-    if (!queued) { queued = true; requestAnimationFrame(spy); }
-  }, { passive: true });
-  addEventListener("resize", spy, { passive: true });
-  spy();
-})();
-
-/* ---------- reveal ---------- */
-(function () {
-  const items = document.querySelectorAll(".rv");
-  if (!("IntersectionObserver" in window) ||
-      matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    items.forEach(el => el.classList.add("in"));
-    return;
+function selectCategory(category) {
+  active = category;
+  for (const item of filterList.children) {
+    item.setAttribute('aria-pressed', String(item.textContent === active));
   }
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => {
-      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+  updateResults();
+}
+
+function example(demo) {
+  const panel = element('section', '', 'demo');
+  panel.setAttribute('aria-label', 'Illustrative workflow');
+  const tabs = element('div', '', 'filters');
+  const title = element('p', '', 'demo-title');
+  const value = element('p', '', 'demo-value');
+  const content = element('div', '');
+  content.setAttribute('aria-live', 'polite');
+  content.append(title, value);
+  panel.append(element('p', 'Illustrative workflow', 'kicker'), tabs, content);
+  for (const [label, heading, description] of demo) {
+    const control = element('button', label, 'filter');
+    control.type = 'button';
+    control.setAttribute('aria-pressed', 'false');
+    control.addEventListener('click', () => {
+      for (const item of tabs.children) item.setAttribute('aria-pressed', String(item === control));
+      title.textContent = heading;
+      value.textContent = description;
     });
-  }, { rootMargin: "0px 0px -8% 0px" });
-  items.forEach(el => io.observe(el));
-})();
+    tabs.append(control);
+  }
+  tabs.firstElementChild.click();
+  return panel;
+}
+
+function showProject(project, button) {
+  opener = button;
+  document.querySelector('#detail-title').textContent = project.name;
+  document.querySelector('#detail-meta').textContent = [project.category, project.status].join(' · ');
+  const body = document.querySelector('#detail-body');
+  body.replaceChildren(element('p', project.summary));
+  const actions = element('div', '', 'actions dialog-links');
+  if (project.url) actions.append(external(project.urlLabel, project.url, project.name, 'control primary'));
+  if (project.repo) actions.append(external('View source', project.repo, project.name, 'control'));
+  if (actions.childElementCount) body.append(actions);
+  if (demos[project.id]) body.append(example(demos[project.id]));
+  if (project.note) body.append(element('p', project.note));
+  if (project.problem) body.append(element('h3', 'The brief'), element('p', project.problem));
+  body.append(element('h3', project.credit ? 'Scope' : 'What we built'));
+  const details = element('ul', '');
+  for (const detail of project.details) details.append(element('li', detail));
+  body.append(details);
+  if (project.stack.length) {
+    body.append(element('h3', 'Technologies and features'));
+    const stack = element('ul', '', 'workflow');
+    for (const tool of project.stack) stack.append(element('li', tool));
+    body.append(stack);
+  }
+  if (project.credit) body.append(element('h3', 'Credit'), element('p', project.credit));
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+
+for (const label of filters) {
+  const button = element('button', label, 'filter');
+  button.type = 'button';
+  button.setAttribute('aria-pressed', String(label === active));
+  button.addEventListener('click', () => selectCategory(label));
+  filterList.append(button);
+}
+for (const node of document.querySelectorAll('[data-feature]')) drawActions(node, projectById.get(node.dataset.feature));
+search.addEventListener('input', updateResults);
+publicOnly.addEventListener('change', updateResults);
+document.querySelector('#reset').addEventListener('click', () => {
+  search.value = '';
+  publicOnly.checked = false;
+  selectCategory('All');
+  search.focus();
+});
+document.addEventListener('click', event => {
+  const button = event.target.closest('button[data-project]');
+  if (button) showProject(projectById.get(button.dataset.project), button);
+  if (event.target === dialog) {
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  }
+});
+dialog.addEventListener('close', () => opener?.focus());
+document.querySelector('#toolbar').hidden = false;
+document.querySelector('#result-options').hidden = false;
+updateResults();
 </script>
 </body>
 </html>
